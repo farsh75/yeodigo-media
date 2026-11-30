@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-01-b-europe-strike",
+ "duration": 15.6,
+ "credits": [
+  {
+   "scene": 1,
+   "query": "paris winter street",
+   "pixabay_id": 2174,
+   "page": "https://pixabay.com/videos/id-2174/",
+   "user": "Jahhoo",
+   "tags": "paris, street, france, traffic, center, city, cafe",
+   "kind": "video"
+  },
+  {
+   "scene": 2,
+   "query": "paris airport",
+   "pixabay_id": 203403,
+   "page": "https://pixabay.com/videos/id-203403/",
+   "user": "TungArt7",
+   "tags": "arc de triomphe, paris, france, architecture, cityscape, skyline, travel, europe, aerial, panoramic, tourism",
+   "kind": "video"
+  },
+  {
+   "scene": 3,
+   "query": "paris eiffel night",
+   "pixabay_id": 203402,
+   "page": "https://pixabay.com/videos/id-203402/",
+   "user": "TungArt7",
+   "tags": "eiffel tower, eiffel, paris, france, architecture, sunset, travel, europe, construction, french, landscape, tourism",
+   "kind": "video"
+  },
+  {
+   "scene": 4,
+   "query": "paris rain street",
+   "pixabay_id": 188535,
+   "page": "https://pixabay.com/videos/id-188535/",
+   "user": "Orioto",
+   "tags": "rain, city light, night, atmospheric, slow motion, paris, street",
+   "kind": "video"
+  },
+  {
+   "scene": 5,
+   "query": "paris cafe winter",
+   "pixabay_id": 215421,
+   "page": "https://pixabay.com/videos/id-215421/",
+   "user": "Yago_Trillo",
+   "tags": "eiffel tower, river, boats, paris, france, city, architecture, travel, water",
+   "kind": "video"
+  },
+  {
+   "scene": 6,
+   "query": "paris seine",
+   "pixabay_id": 269992,
+   "page": "https://pixabay.com/videos/id-269992/",
+   "user": "TatianaTz",
+   "tags": "eiffel tower, france, paris, monument, tourism, structure, metallic, architecture, destination, touristic, famous, historical, sky, blue, river, seine, luminous, foliage, shore, landscape, reflections, ripples, bike, motorcycle, light breeze",
+   "kind": "video"
+  }
+ ],
+ "license": "Pixabay Content License (상업 이용·출처 표기 불필요)"
+}

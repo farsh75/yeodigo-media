@@ -1,0 +1,61 @@
+{
+ "id": "2026-11-30-b-okinawa-tax",
+ "duration": 15.6,
+ "credits": [
+  {
+   "scene": 1,
+   "query": "okinawa beach",
+   "pixabay_id": 357529,
+   "page": "https://pixabay.com/videos/id-357529/",
+   "user": "FreemanGoldFamily",
+   "tags": "miyakojima, okinawa, japan, sea, miyako blue, natural, beautiful sea, superb view, beautiful, pretty, water, beach, blue sea, landscape, nature background, beautiful nature, seascape",
+   "kind": "video"
+  },
+  {
+   "scene": 2,
+   "query": "okinawa naha street",
+   "pixabay_id": 233241,
+   "page": "https://pixabay.com/videos/id-233241/",
+   "user": "Kanenori",
+   "tags": "coast, driftwood, tern, subtropical, coral reef, uninhabited island, okinawa, japan",
+   "kind": "video"
+  },
+  {
+   "scene": 3,
+   "query": "okinawa sea",
+   "pixabay_id": 226564,
+   "page": "https://pixabay.com/videos/id-226564/",
+   "user": "Kanenori",
+   "tags": "ocean, sea, sand, coral reef, calm, emerald, cristal, tern, uninhabited island, okinawa, japan",
+   "kind": "video"
+  },
+  {
+   "scene": 4,
+   "query": "okinawa family beach",
+   "pixabay_id": 232415,
+   "page": "https://pixabay.com/videos/id-232415/",
+   "user": "Kanenori",
+   "tags": "sea, coast, subtropical, morning, okinawa, wavelet, japan",
+   "kind": "video"
+  },
+  {
+   "scene": 5,
+   "query": "okinawa island",
+   "pixabay_id": 222154,
+   "page": "https://pixabay.com/videos/id-222154/",
+   "user": "Kanenori",
+   "tags": "island, sea, clouds, coast, subtropical, okinawa, japan",
+   "kind": "video"
+  },
+  {
+   "scene": 6,
+   "query": "okinawa sunset",
+   "pixabay_id": 232594,
+   "page": "https://pixabay.com/videos/id-232594/",
+   "user": "Kanenori",
+   "tags": "ocean, sea, coast, subtropical, kume iskand, okinawa, 日本",
+   "kind": "video"
+  }
+ ],
+ "license": "Pixabay Content License (상업 이용·출처 표기 불필요)"
+}
