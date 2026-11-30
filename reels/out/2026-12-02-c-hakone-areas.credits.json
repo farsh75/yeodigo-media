@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-02-c-hakone-areas",
+ "duration": 15.6,
+ "credits": [
+  {
+   "scene": 1,
+   "query": "hakone onsen town",
+   "pixabay_id": 3984364,
+   "page": "https://pixabay.com/photos/sulphur-active-vents-volcanic-3984364/",
+   "user": "pen_ash",
+   "tags": "sulphur, active, vents, volcanic, volcano, nature, steam, landscape, okawudani valley, hakone, japan, hakone, hakone, hakone, hakone, hakone",
+   "kind": "photo"
+  },
+  {
+   "scene": 2,
+   "query": "hakone yumoto",
+   "pixabay_id": 4423115,
+   "page": "https://pixabay.com/photos/japan-hakone-japanese-alps-lake-4423115/",
+   "user": "conxin06",
+   "tags": "japan, hakone, japanese alps, lake, fog, boat japanese, nature, traditional, culture, landscape, Japan, Hakone, Kanagawa",
+   "kind": "photo"
+  },
+  {
+   "scene": 3,
+   "query": "hakone tozan train",
+   "pixabay_id": 3971861,
+   "page": "https://pixabay.com/photos/lake-ashi-hakone-lake-pirate-ship-3971861/",
+   "user": "pen_ash",
+   "tags": "lake ashi, hakone, lake, pirate ship, transport, japan, nature, travel, sightseeing, blue lake",
+   "kind": "photo"
+  },
+  {
+   "scene": 4,
+   "query": "hakone ropeway",
+   "pixabay_id": 3407458,
+   "page": "https://pixabay.com/photos/hakone-pirate-boat-japan-lake-boat-3407458/",
+   "user": "weerts",
+   "tags": "hakone, pirate boat, japan, lake, boat, japanese, ship, travel, water, nature, landscape, tourist, scenery, fuji, sightseeing, hakone, hakone, hakone, hakone, hakone",
+   "kind": "photo"
+  },
+  {
+   "scene": 5,
+   "query": "lake ashi hakone",
+   "pixabay_id": 5260382,
+   "page": "https://pixabay.com/photos/hakone-lake-lake-ashinoko-ship-5260382/",
+   "user": "Glorfmorph",
+   "tags": "hakone, lake, nature, lake ashinoko, ship, pirate, pirate ship, fog, water, sightseeing, japan",
+   "kind": "photo"
+  },
+  {
+   "scene": 6,
+   "query": "hakone mountain",
+   "pixabay_id": 2582263,
+   "page": "https://pixabay.com/photos/mount-fuji-hakone-clear-skies-2582263/",
+   "user": "c7corvette1327",
+   "tags": "mount fuji, hakone, clear skies, hakone, hakone, hakone, hakone, hakone",
+   "kind": "photo"
+  }
+ ],
+ "license": "Pixabay Content License (상업 이용·출처 표기 불필요)"
+}
