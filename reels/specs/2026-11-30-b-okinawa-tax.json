@@ -1,0 +1,71 @@
+{
+ "exclude": [
+  "hawaii",
+  "bali",
+  "thailand",
+  "hotel room",
+  "bedroom"
+ ],
+ "from_item": "2026-11-30-b-instagram-1",
+ "id": "2026-11-30-b-okinawa-tax",
+ "place": [
+  "okinawa"
+ ],
+ "scenes": [
+  {
+   "fallback": [
+    "okinawa sea",
+    "okinawa coast"
+   ],
+   "kicker": "2월 이후 오키나와 가는 분",
+   "query": "okinawa beach",
+   "sub": "2027년 2월 1일 숙박분부터",
+   "text": "오키나와 숙박세\n1인 1박 ==2%=="
+  },
+  {
+   "fallback": [
+    "okinawa city",
+    "okinawa"
+   ],
+   "query": "okinawa naha street",
+   "sub": "1,000엔 단위 내림 후 2%",
+   "text": "1인 8,500엔이면\n==160엔=="
+  },
+  {
+   "fallback": [
+    "okinawa beach"
+   ],
+   "query": "okinawa sea",
+   "sub": "방 1박 2만 엔 · 식사 제외",
+   "text": "둘이 4박이면\n==1,600엔=="
+  },
+  {
+   "fallback": [
+    "okinawa beach",
+    "okinawa island"
+   ],
+   "query": "okinawa family beach",
+   "sub": "방 1박 6만 엔 기준",
+   "text": "아이도 요금 내면\n4인 3박 ==3,600엔=="
+  },
+  {
+   "fallback": [
+    "okinawa coast",
+    "okinawa"
+   ],
+   "query": "okinawa island",
+   "sub": "결제 총액에 들었나 확인",
+   "text": "1인 10만 엔 넘으면\n==2,000엔== 고정"
+  },
+  {
+   "fallback": [
+    "okinawa beach"
+   ],
+   "query": "okinawa sunset",
+   "sub": "여디고 · 여행 어디로 갈까?",
+   "text": "저장해 두고\n예약할 때 꺼내 보기"
+  }
+ ],
+ "title": "오키나와 숙박세, 1인 1박 2%",
+ "rev": 1
+}
