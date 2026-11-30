@@ -4,57 +4,57 @@
  "credits": [
   {
    "scene": 1,
-   "query": "hakone onsen town",
-   "pixabay_id": 3984364,
-   "page": "https://pixabay.com/photos/sulphur-active-vents-volcanic-3984364/",
-   "user": "pen_ash",
-   "tags": "sulphur, active, vents, volcanic, volcano, nature, steam, landscape, okawudani valley, hakone, japan, hakone, hakone, hakone, hakone, hakone",
-   "kind": "photo"
+   "query": "mount fuji hakone",
+   "pixabay_id": 173522,
+   "page": "https://pixabay.com/videos/id-173522/",
+   "user": "Kanenori",
+   "tags": "mount fuji, morning, clouds, japan, landscape",
+   "kind": "video"
   },
   {
    "scene": 2,
-   "query": "hakone yumoto",
-   "pixabay_id": 4423115,
-   "page": "https://pixabay.com/photos/japan-hakone-japanese-alps-lake-4423115/",
-   "user": "conxin06",
-   "tags": "japan, hakone, japanese alps, lake, fog, boat japanese, nature, traditional, culture, landscape, Japan, Hakone, Kanagawa",
-   "kind": "photo"
+   "query": "japan onsen town river",
+   "pixabay_id": 180386,
+   "page": "https://pixabay.com/videos/id-180386/",
+   "user": "Kanenori",
+   "tags": "intersection, cars, pedestrian, night, urban, osaka, japan",
+   "kind": "video"
   },
   {
    "scene": 3,
-   "query": "hakone tozan train",
-   "pixabay_id": 3971861,
-   "page": "https://pixabay.com/photos/lake-ashi-hakone-lake-pirate-ship-3971861/",
-   "user": "pen_ash",
-   "tags": "lake ashi, hakone, lake, pirate ship, transport, japan, nature, travel, sightseeing, blue lake",
-   "kind": "photo"
+   "query": "japan mountain train forest",
+   "pixabay_id": 228847,
+   "page": "https://pixabay.com/videos/id-228847/",
+   "user": "Kanenori",
+   "tags": "waterfall, mountain stream, flow, stone, moss, forest, nature, japan",
+   "kind": "video"
   },
   {
    "scene": 4,
-   "query": "hakone ropeway",
-   "pixabay_id": 3407458,
-   "page": "https://pixabay.com/photos/hakone-pirate-boat-japan-lake-boat-3407458/",
-   "user": "weerts",
-   "tags": "hakone, pirate boat, japan, lake, boat, japanese, ship, travel, water, nature, landscape, tourist, scenery, fuji, sightseeing, hakone, hakone, hakone, hakone, hakone",
-   "kind": "photo"
+   "query": "owakudani",
+   "pixabay_id": 169951,
+   "page": "https://pixabay.com/videos/id-169951/",
+   "user": "Kanenori",
+   "tags": "starry sky, mountains, milky way, universe, cloud, city lights, hotakadake, chubu mountain national park, time lapse, japan",
+   "kind": "video"
   },
   {
    "scene": 5,
-   "query": "lake ashi hakone",
-   "pixabay_id": 5260382,
-   "page": "https://pixabay.com/photos/hakone-lake-lake-ashinoko-ship-5260382/",
-   "user": "Glorfmorph",
-   "tags": "hakone, lake, nature, lake ashinoko, ship, pirate, pirate ship, fog, water, sightseeing, japan",
-   "kind": "photo"
+   "query": "lake ashi pirate ship",
+   "pixabay_id": 225661,
+   "page": "https://pixabay.com/videos/id-225661/",
+   "user": "Kanenori",
+   "tags": "lake, fireworks, night view, city, lake biwa, summer events, colorful, japan",
+   "kind": "video"
   },
   {
    "scene": 6,
-   "query": "hakone mountain",
-   "pixabay_id": 2582263,
-   "page": "https://pixabay.com/photos/mount-fuji-hakone-clear-skies-2582263/",
-   "user": "c7corvette1327",
-   "tags": "mount fuji, hakone, clear skies, hakone, hakone, hakone, hakone, hakone",
-   "kind": "photo"
+   "query": "lake ashi mount fuji",
+   "pixabay_id": 234930,
+   "page": "https://pixabay.com/videos/id-234930/",
+   "user": "Kanenori",
+   "tags": "mountains, mount fuji, volcano, winter, snow, neat, japan, japancontest",
+   "kind": "video"
   }
  ],
  "license": "Pixabay Content License (상업 이용·출처 표기 불필요)"
