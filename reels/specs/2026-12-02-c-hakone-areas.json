@@ -19,10 +19,9 @@
     "hakone mountain"
    ],
    "kicker": "하코네 1박 처음인 분",
-   "query": "hakone onsen town",
+   "query": "mount fuji hakone",
    "sub": "유모토 · 미야노시타 · 고라 · 아시노코",
    "text": "하코네 숙소\n구역 ==4곳==",
-   "pixabay_id": 2582263,
    "focus_x": 0.75
   },
   {
@@ -48,31 +47,28 @@
     "owakudani",
     "hakone mountain"
    ],
-   "query": "hakone ropeway",
+   "query": "owakudani",
    "sub": "케이블카 갈아타는 역 · 관광 동선 편함",
-   "text": "③ 고라\n유모토서 ==40분==",
-   "pixabay_id": 3984364
+   "text": "③ 고라\n유모토서 ==40분=="
   },
   {
    "fallback": [
     "hakone lake",
     "hakone torii"
    ],
-   "query": "lake ashi hakone",
+   "query": "lake ashi pirate ship",
    "sub": "호수 앞 아침 · 케이블카·로프웨이 갈아타기",
-   "text": "④ 아시노코\n유모토서 ==80분+==",
-   "pixabay_id": 3971861
+   "text": "④ 아시노코\n유모토서 ==80분+=="
   },
   {
    "fallback": [
     "hakone"
    ],
-   "query": "hakone mountain",
+   "query": "lake ashi mount fuji",
    "sub": "여디고 · 여행 어디로 갈까?",
-   "text": "저장해 두고\n예약할 때 꺼내 보기",
-   "pixabay_id": 7006697
+   "text": "저장해 두고\n예약할 때 꺼내 보기"
   }
  ],
  "title": "하코네 숙소, 구역 4곳으로 선택",
- "rev": 2
+ "rev": 3
 }
