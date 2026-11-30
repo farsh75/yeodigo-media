@@ -9,8 +9,7 @@
  "from_item": "2026-12-02-c-instagram-1",
  "id": "2026-12-02-c-hakone-areas",
  "place": [
-  "hakone",
-  "japan"
+  "hakone"
  ],
  "scenes": [
   {
@@ -19,26 +18,25 @@
     "hakone mountain"
    ],
    "kicker": "하코네 1박 처음인 분",
-   "query": "mount fuji hakone",
+   "query": "hakone onsen town",
    "sub": "유모토 · 미야노시타 · 고라 · 아시노코",
-   "text": "하코네 숙소\n구역 ==4곳==",
-   "focus_x": 0.75
+   "text": "하코네 숙소\n구역 ==4곳=="
   },
   {
    "fallback": [
-    "japanese river autumn",
-    "hakone forest"
+    "hakone river",
+    "hakone"
    ],
-   "query": "japan onsen town river",
+   "query": "hakone yumoto",
    "sub": "로망스카 한 번 · 도착하자마자 온천",
    "text": "① 유모토\n신주쿠 ==80분=="
   },
   {
    "fallback": [
-    "hakone forest",
-    "hakone shrine"
+    "hakone train",
+    "hakone mountain"
    ],
-   "query": "japan mountain train forest",
+   "query": "hakone tozan train",
    "sub": "12월 15일 개업 · 클래식 호텔도 이 구역",
    "text": "② 산 중턱\n새 호텔 ==126실=="
   },
@@ -47,7 +45,7 @@
     "owakudani",
     "hakone mountain"
    ],
-   "query": "owakudani",
+   "query": "hakone ropeway",
    "sub": "케이블카 갈아타는 역 · 관광 동선 편함",
    "text": "③ 고라\n유모토서 ==40분=="
   },
@@ -56,7 +54,7 @@
     "hakone lake",
     "hakone torii"
    ],
-   "query": "lake ashi pirate ship",
+   "query": "lake ashi hakone",
    "sub": "호수 앞 아침 · 케이블카·로프웨이 갈아타기",
    "text": "④ 아시노코\n유모토서 ==80분+=="
   },
@@ -64,11 +62,10 @@
    "fallback": [
     "hakone"
    ],
-   "query": "lake ashi mount fuji",
+   "query": "hakone mountain",
    "sub": "여디고 · 여행 어디로 갈까?",
    "text": "저장해 두고\n예약할 때 꺼내 보기"
   }
  ],
- "title": "하코네 숙소, 구역 4곳으로 선택",
- "rev": 3
+ "title": "하코네 숙소, 구역 4곳으로 선택"
 }
