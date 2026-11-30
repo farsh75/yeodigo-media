@@ -5,10 +5,10 @@
   {
    "scene": 1,
    "query": "paris winter street",
-   "pixabay_id": 2174,
-   "page": "https://pixabay.com/videos/id-2174/",
-   "user": "Jahhoo",
-   "tags": "paris, street, france, traffic, center, city, cafe",
+   "pixabay_id": 32115,
+   "page": "https://pixabay.com/videos/id-32115/",
+   "user": "Joshuamiranda",
+   "tags": "city, france, paris, europe, architecture, urban, french, landmark, travel, famous, tourism, cityscape, building, tower, monument, capital, street, european, historic, sightseeing, provence, culture, attraction",
    "kind": "video"
   },
   {
@@ -32,28 +32,28 @@
   {
    "scene": 4,
    "query": "paris rain street",
-   "pixabay_id": 188535,
-   "page": "https://pixabay.com/videos/id-188535/",
-   "user": "Orioto",
-   "tags": "rain, city light, night, atmospheric, slow motion, paris, street",
+   "pixabay_id": 17,
+   "page": "https://pixabay.com/videos/id-17/",
+   "user": "DistillVideos",
+   "tags": "triumphal arch, paris, traffic, cars, avenue des champs-élysées, france, street, roundabout traffic, traffic circle, gyratory traffic, rotary traffic, europe, city, driving, monument, roman",
    "kind": "video"
   },
   {
    "scene": 5,
    "query": "paris cafe winter",
-   "pixabay_id": 215421,
-   "page": "https://pixabay.com/videos/id-215421/",
-   "user": "Yago_Trillo",
-   "tags": "eiffel tower, river, boats, paris, france, city, architecture, travel, water",
+   "pixabay_id": 54705,
+   "page": "https://pixabay.com/videos/id-54705/",
+   "user": "OlivierDeFrance",
+   "tags": "paris, tour eiffel, france, tour, eiffel, capital, europe",
    "kind": "video"
   },
   {
    "scene": 6,
    "query": "paris seine",
-   "pixabay_id": 269992,
-   "page": "https://pixabay.com/videos/id-269992/",
+   "pixabay_id": 269986,
+   "page": "https://pixabay.com/videos/id-269986/",
    "user": "TatianaTz",
-   "tags": "eiffel tower, france, paris, monument, tourism, structure, metallic, architecture, destination, touristic, famous, historical, sky, blue, river, seine, luminous, foliage, shore, landscape, reflections, ripples, bike, motorcycle, light breeze",
+   "tags": "river, seine, architecture, sky, nature, water, to flow, bridge, shore, landscape, tower, buildings, paris, france, promenade, contemplate, reflections, light, light breeze, ripples, urban, city, capital city",
    "kind": "video"
   }
  ],
