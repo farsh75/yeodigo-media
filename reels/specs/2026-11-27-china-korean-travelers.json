@@ -19,7 +19,8 @@
    "kicker": "주말 해외여행 정하는 분",
    "query": "shanghai skyline",
    "sub": "1~9월 한국인 출국 · 전년 대비",
-   "text": "동남아 줄 때\n중국은 ==14.3%== 늘었다"
+   "text": "동남아 줄 때\n중국은 ==14.3%== 늘었다",
+   "pixabay_id": 267747
   },
   {
    "fallback": [
@@ -27,7 +28,8 @@
    ],
    "query": "shanghai bund",
    "sub": "1~9월 · 한국은행 보고서(보도)",
-   "text": "중국 간 한국인\n==258만 명=="
+   "text": "중국 간 한국인\n==258만 명==",
+   "pixabay_id": 200193
   },
   {
    "fallback": [
@@ -35,7 +37,8 @@
    ],
    "query": "shanghai street",
    "sub": "베트남 -10% · 전체 출국 +1.9%",
-   "text": "필리핀은\n==22.3%== 줄었다"
+   "text": "필리핀은\n==22.3%== 줄었다",
+   "pixabay_id": 177032
   },
   {
    "fallback": [
@@ -51,8 +54,8 @@
     "shanghai tower"
    ],
    "query": "shanghai river night",
-   "sub": "11월 25일 기준 연장 발표 전",
-   "text": "무비자는\n==12월 31일==까지",
+   "sub": "12월 1일 2년 연장 발표 · 한 번에 30일 이내",
+   "text": "무비자는\n==2028년 말==까지",
    "pixabay_id": 198979
   },
   {
@@ -61,9 +64,10 @@
    ],
    "query": "shanghai sunset",
    "sub": "여디고 · 여행 어디로 갈까?",
-   "text": "저장해 두고\n예약할 때 꺼내 보기"
+   "text": "저장해 두고\n예약할 때 꺼내 보기",
+   "pixabay_id": 267741
   }
  ],
  "title": "중국 간 한국인 14.3% 늘 때 필리핀 22.3% 줄었다",
- "rev": 3
+ "rev": 4
 }
