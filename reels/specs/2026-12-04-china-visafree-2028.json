@@ -1,0 +1,72 @@
+{
+ "exclude": [
+  "hong kong",
+  "tokyo",
+  "singapore",
+  "taipei",
+  "seoul"
+ ],
+ "from_item": "2026-12-04-a-instagram-1",
+ "id": "2026-12-04-china-visafree-2028",
+ "place": [
+  "shanghai"
+ ],
+ "scenes": [
+  {
+   "fallback": [
+    "shanghai city",
+    "shanghai"
+   ],
+   "kicker": "내년에 중국 가는 분",
+   "query": "shanghai skyline",
+   "sub": "12월 1일 중국 외교부 발표(보도)",
+   "text": "중국 무비자,\n==2028년== 말까지"
+  },
+  {
+   "fallback": [
+    "shanghai river",
+    "shanghai"
+   ],
+   "query": "shanghai bund",
+   "sub": "한국 일반여권 기준",
+   "text": "한 번에 최대\n==30일=="
+  },
+  {
+   "fallback": [
+    "shanghai traffic",
+    "shanghai"
+   ],
+   "query": "shanghai street",
+   "sub": "취업·유학·취재·공연은 비자 먼저",
+   "text": "관광·비즈니스·친지\n교류·경유 ==5가지=="
+  },
+  {
+   "fallback": [
+    "shanghai metro",
+    "shanghai"
+   ],
+   "query": "shanghai airport",
+   "sub": "무비자라도 입국은 심사 뒤 결정",
+   "text": "심사대 대비\n귀국표·숙소·일정"
+  },
+  {
+   "fallback": [
+    "shanghai lane",
+    "shanghai"
+   ],
+   "query": "shanghai old town",
+   "sub": "호텔은 주숙등기 대신 해 줌",
+   "text": "친척 집에 묵으면\n도착 ==24시간== 안 신고"
+  },
+  {
+   "fallback": [
+    "shanghai skyline dusk",
+    "shanghai"
+   ],
+   "query": "shanghai night",
+   "sub": "여디고 · 여행 어디로 갈까?",
+   "text": "저장해 두고\n예약할 때 꺼내 보기"
+  }
+ ],
+ "title": "중국 무비자, 2028년 말까지"
+}
