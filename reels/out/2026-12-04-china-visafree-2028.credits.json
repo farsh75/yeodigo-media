@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-04-china-visafree-2028",
+ "duration": 15.6,
+ "credits": [
+  {
+   "scene": 1,
+   "query": "shanghai skyline",
+   "pixabay_id": 267747,
+   "page": "https://pixabay.com/videos/id-267747/",
+   "user": "TungArt7",
+   "tags": "shanghai, building, china, city, landscape, finance, travel, urban, outdoor, sunset, center, asia, architecture, modern, high angle view, commerce, skyline, tourism, financial, sunrise, district, light, skyscraper, night",
+   "kind": "video"
+  },
+  {
+   "scene": 2,
+   "query": "shanghai bund",
+   "pixabay_id": 200193,
+   "page": "https://pixabay.com/videos/id-200193/",
+   "user": "D-GM",
+   "tags": "buildings, skyscrapers, city, china, aerial, drone, urban, shanghai, pudong, night, world financial centre, dji, uas, uav, tv pearl tower, bund, architecture, cityscape, river, asia, lights, panorama",
+   "kind": "video"
+  },
+  {
+   "scene": 3,
+   "query": "shanghai street",
+   "pixabay_id": 390432,
+   "page": "https://pixabay.com/videos/id-390432/",
+   "user": "acresoffilm",
+   "tags": "cityscape, shanghai skyline, chinese city, shanghai, china travel, china, aerial city, travel video, shanghai world financial center",
+   "kind": "video"
+  },
+  {
+   "scene": 4,
+   "query": "shanghai airport",
+   "pixabay_id": 212404,
+   "page": "https://pixabay.com/videos/id-212404/",
+   "user": "素君",
+   "tags": "shanghai, tall buildings, the bund, night view, city, lights, night, landscape",
+   "kind": "video"
+  },
+  {
+   "scene": 5,
+   "query": "shanghai old town",
+   "pixabay_id": 177032,
+   "page": "https://pixabay.com/videos/id-177032/",
+   "user": "D-GM",
+   "tags": "buildings, tv tower, skyscrapers, city, china, aerial, drone, urban, sunshine, park, river, water, shanghai, pudong, shanghai tv tower, pearl tower",
+   "kind": "video"
+  },
+  {
+   "scene": 6,
+   "query": "shanghai night",
+   "pixabay_id": 177347,
+   "page": "https://pixabay.com/videos/id-177347/",
+   "user": "D-GM",
+   "tags": "buildings, skyscrapers, city, china, aerial, drone, urban, shanghai, pudong, night, world financial centre",
+   "kind": "video"
+  }
+ ],
+ "license": "Pixabay Content License (상업 이용·출처 표기 불필요)"
+}
