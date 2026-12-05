@@ -1,0 +1,80 @@
+{
+ "exclude": [
+  "hotel room",
+  "bedroom",
+  "lobby",
+  "kyoto",
+  "tokyo",
+  "osaka",
+  "fuji city"
+ ],
+ "from_item": "2026-12-02-c-instagram-1",
+ "id": "2026-12-02-c-hakone-areas-v2",
+ "place": [
+  "hakone"
+ ],
+ "scene_note": "장면마다 다른 곳: 1 하코네 전경(호수 X) · 2 유모토 온천가·강·다리 · 3 등산열차 · 4 오와쿠다니·로프웨이(고라에서 갈아탐) · 5 아시노코 · 6 숲·산. 같은 호수 사진 반복 금지",
+ "scenes": [
+  {
+   "fallback": [
+    "hakone mountain",
+    "hakone onsen",
+    "hakone"
+   ],
+   "kicker": "하코네 1박 처음인 분",
+   "query": "hakone autumn",
+   "sub": "유모토 · 미야노시타 · 고라 · 아시노코",
+   "text": "하코네 숙소\n구역 ==4곳=="
+  },
+  {
+   "fallback": [
+    "hakone onsen",
+    "hakone hot spring",
+    "hakone river",
+    "hakone bridge"
+   ],
+   "query": "hakone yumoto",
+   "sub": "로망스카 한 번 · 도착하자마자 온천",
+   "text": "① 유모토\n신주쿠 ==80분=="
+  },
+  {
+   "fallback": [
+    "hakone train",
+    "hakone mountain railway",
+    "hakone station"
+   ],
+   "query": "hakone tozan railway",
+   "sub": "12월 15일 개업 · 클래식 호텔도 이 구역",
+   "text": "② 산 중턱\n새 호텔 ==126실=="
+  },
+  {
+   "fallback": [
+    "hakone ropeway",
+    "hakone cable car",
+    "hakone volcano"
+   ],
+   "query": "owakudani",
+   "sub": "케이블카 갈아타는 역 · 관광 동선 편함",
+   "text": "③ 고라\n유모토서 ==40분=="
+  },
+  {
+   "fallback": [
+    "hakone lake",
+    "hakone torii"
+   ],
+   "query": "lake ashi hakone",
+   "sub": "호수 앞 아침 · 케이블카·로프웨이 갈아타기",
+   "text": "④ 아시노코\n유모토서 ==80분+=="
+  },
+  {
+   "fallback": [
+    "hakone mountain",
+    "hakone"
+   ],
+   "query": "hakone forest",
+   "sub": "여디고 · 여행 어디로 갈까?",
+   "text": "저장해 두고\n예약할 때 꺼내 보기"
+  }
+ ],
+ "title": "하코네 숙소, 구역 4곳으로 선택"
+}
