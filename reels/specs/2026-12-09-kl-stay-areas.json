@@ -1,0 +1,81 @@
+{
+ "exclude": [
+  "singapore",
+  "bangkok",
+  "china",
+  "dubai"
+ ],
+ "from_item": "2026-12-09-c-instagram-1",
+ "id": "2026-12-09-kl-stay-areas",
+ "place": [
+  "kuala lumpur",
+  "malaysia"
+ ],
+ "scenes": [
+  {
+   "fallback": [
+    "kuala lumpur night",
+    "kuala lumpur city"
+   ],
+   "kicker": "쿠알라룸푸르 처음 가는 분",
+   "query": "kuala lumpur skyline",
+   "sub": "KL 센트럴 · KLCC · 부킷빈탕",
+   "text": "숙소 지역은\n==3곳==이면 끝"
+  },
+  {
+   "fallback": [
+    "kuala lumpur monorail",
+    "kuala lumpur station"
+   ],
+   "query": "kuala lumpur train",
+   "sub": "KLIA 익스프레스 · 첫차 새벽 5시",
+   "text": "공항열차 종점\nKL 센트럴 ==28분=="
+  },
+  {
+   "fallback": [
+    "kuala lumpur airport",
+    "kuala lumpur street night"
+   ],
+   "query": "kuala lumpur night",
+   "sub": "숙소는 출발일 날짜부터",
+   "text": "부산 토·일 편\n새벽 2시 도착, 첫차 ==05:00=="
+  },
+  {
+   "fallback": [
+    "kuala lumpur towers",
+    "kuala lumpur skyline night"
+   ],
+   "query": "petronas towers",
+   "sub": "KL 센트럴에서 LRT 직통",
+   "text": "첫 방문·야경은\nKLCC"
+  },
+  {
+   "fallback": [
+    "kuala lumpur street food",
+    "kuala lumpur shopping street"
+   ],
+   "query": "bukit bintang",
+   "sub": "KL 센트럴에서 모노레일 직통",
+   "text": "쇼핑·먹거리는\n부킷빈탕"
+  },
+  {
+   "fallback": [
+    "kuala lumpur traffic",
+    "kuala lumpur skyline"
+   ],
+   "query": "kuala lumpur city",
+   "sub": "지금 RM55 · 관광세 1실 1박 RM10",
+   "text": "1월부터 공항열차\n편도 ==RM65=="
+  },
+  {
+   "fallback": [
+    "kuala lumpur skyline",
+    "malaysia city"
+   ],
+   "query": "kuala lumpur skyline sunset",
+   "sub": "여디고 · 여행 어디로 갈까?",
+   "text": "저장해 두고\n예약할 때 꺼내 보기"
+  }
+ ],
+ "title": "쿠알라룸푸르 숙소, 3곳 중 하나"
+}

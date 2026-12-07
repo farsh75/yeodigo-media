@@ -1,0 +1,85 @@
+{
+ "exclude": [
+  "hotel room",
+  "bedroom",
+  "lobby",
+  "pool villa",
+  "resort pool",
+  "kuta",
+  "seminyak",
+  "nusa penida",
+  "uluwatu"
+ ],
+ "from_item": "2026-12-06-c-instagram-1",
+ "id": "2026-12-06-c-kimpton-ubud",
+ "place": [
+  "ubud",
+  "bali"
+ ],
+ "scenes": [
+  {
+   "fallback": [
+    "ubud street",
+    "bali ubud"
+   ],
+   "kicker": "우붓 숙소 찾는 분",
+   "query": "ubud",
+   "sub": "걸어서 · 2026년 12월 개장",
+   "text": "우붓 새 킴튼,\n왕궁까지 ==7분=="
+  },
+  {
+   "fallback": [
+    "ubud temple",
+    "ubud street"
+   ],
+   "query": "ubud palace",
+   "sub": "호텔스닷컴 도보 안내",
+   "text": "왕궁·시장·짬뿌한\n모두 ==0.7km=="
+  },
+  {
+   "fallback": [
+    "ubud jungle",
+    "bali ubud"
+   ],
+   "query": "ubud jungle river",
+   "sub": "레스토랑·바 5곳",
+   "text": "킴튼 인도네시아 첫 호텔\n==101실=="
+  },
+  {
+   "fallback": [
+    "ubud",
+    "bali ubud"
+   ],
+   "query": "ubud rice terrace",
+   "sub": "스위트는 일부 · 에센셜 룸은 없음",
+   "text": "개인 풀 확실한 건\n빌라 ==232㎡=="
+  },
+  {
+   "fallback": [
+    "ubud",
+    "bali ubud"
+   ],
+   "query": "ubud temple",
+   "sub": "12/16~17 호텔스닷컴 · 날짜마다 다름",
+   "text": "세금 포함 1박\n==40만 원==대"
+  },
+  {
+   "fallback": [
+    "ubud",
+    "bali"
+   ],
+   "query": "ubud rice field",
+   "sub": "셔틀 왕복 1대 약 13.7만 원",
+   "text": "공항에서 차로\n==93분=="
+  },
+  {
+   "fallback": [
+    "bali ubud"
+   ],
+   "query": "ubud",
+   "sub": "여디고 · 여행 어디로 갈까?",
+   "text": "저장해 두고\n예약할 때 꺼내 보기"
+  }
+ ],
+ "title": "우붓 새 킴튼, 왕궁까지 걸어서 7분"
+}

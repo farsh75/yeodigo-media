@@ -1,0 +1,72 @@
+{
+ "exclude": [
+  "iceland",
+  "finland",
+  "sweden",
+  "canada",
+  "alaska"
+ ],
+ "from_item": "2026-12-05-a-instagram-1",
+ "id": "2026-12-05-norway-tourist-tax",
+ "place": [
+  "norway"
+ ],
+ "scenes": [
+  {
+   "fallback": [
+    "norway aurora",
+    "norway winter"
+   ],
+   "kicker": "오로라 보러 노르웨이 가는 분",
+   "query": "tromso aurora",
+   "sub": "빠르면 2027년 1월 1일부터",
+   "text": "트롬쇠 숙박비,\n1월부터 ==3%== 더"
+  },
+  {
+   "fallback": [
+    "norway fjord",
+    "norway"
+   ],
+   "query": "lofoten winter",
+   "sub": "트롬쇠 · 베간(로포텐) · 스트란다(게이랑에르)",
+   "text": "노르웨이 첫 관광세\n==3곳==부터"
+  },
+  {
+   "fallback": [
+    "norway city winter",
+    "norway"
+   ],
+   "query": "tromso city",
+   "sub": "약 8,100원 · 1크로네 134.91원(12.2)",
+   "text": "1박 2,000크로네 방\n==60크로네== 더"
+  },
+  {
+   "fallback": [
+    "norway winter",
+    "norway"
+   ],
+   "query": "norway snow house",
+   "sub": "호텔·아파트·휴가용 주택 포함(보도)",
+   "text": "4박이면\n약 ==3.2만 원=="
+  },
+  {
+   "fallback": [
+    "norway fjord",
+    "norway"
+   ],
+   "query": "geiranger fjord",
+   "sub": "지역 규정 확정 뒤 징수",
+   "text": "베간·스트란다\n세율은 아직"
+  },
+  {
+   "fallback": [
+    "norway night",
+    "norway"
+   ],
+   "query": "norway northern lights",
+   "sub": "여디고 · 여행 어디로 갈까?",
+   "text": "저장해 두고\n예약할 때 꺼내 보기"
+  }
+ ],
+ "title": "트롬쇠 숙박비, 빠르면 1월부터 3% 더"
+}

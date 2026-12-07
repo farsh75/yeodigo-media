@@ -1,0 +1,73 @@
+{
+ "exclude": [
+  "hanoi",
+  "bangkok",
+  "thailand",
+  "halong"
+ ],
+ "from_item": "2026-12-07-b-instagram-1",
+ "id": "2026-12-07-hochiminh-night-flights",
+ "place": [
+  "saigon",
+  "ho chi minh",
+  "vietnam"
+ ],
+ "scenes": [
+  {
+   "fallback": [
+    "ho chi minh city night",
+    "vietnam city night"
+   ],
+   "kicker": "호찌민 직항 밤 비행기 타는 분",
+   "query": "saigon night city",
+   "sub": "진에어 12/24부터 매일 · 현지 시각",
+   "text": "새벽 ==01:15== 도착이면\n숙소는 출발일 날짜"
+  },
+  {
+   "fallback": [
+    "vietnam airplane",
+    "saigon traffic night"
+   ],
+   "query": "saigon airport",
+   "sub": "12/3 재개 · 주 5회 · 19:20 인천 출발",
+   "text": "에어프레미아\n밤 ==11시== 도착"
+  },
+  {
+   "fallback": [
+    "ho chi minh street",
+    "vietnam street night"
+   ],
+   "query": "saigon street night",
+   "sub": "25일로 잡으면 보통 오후까지 방 없음",
+   "text": "24일 밤 출발이면\n체크인 ==24일=="
+  },
+  {
+   "fallback": [
+    "ho chi minh city",
+    "vietnam city"
+   ],
+   "query": "saigon skyline",
+   "sub": "에어프레미아 00:30 · 진에어 02:15",
+   "text": "돌아오는 편\n==자정== 넘어 출발"
+  },
+  {
+   "fallback": [
+    "ho chi minh river",
+    "vietnam river city"
+   ],
+   "query": "saigon river night",
+   "sub": "레이트 체크아웃이나 1박 추가 미리",
+   "text": "체크아웃 뒤 출발까지\n==12시간== 넘게"
+  },
+  {
+   "fallback": [
+    "ho chi minh city night",
+    "vietnam night"
+   ],
+   "query": "saigon city lights",
+   "sub": "여디고 · 여행 어디로 갈까?",
+   "text": "저장해 두고\n예약할 때 꺼내 보기"
+  }
+ ],
+ "title": "호찌민 새벽 1시 15분 도착, 숙소는 전날 날짜부터"
+}
