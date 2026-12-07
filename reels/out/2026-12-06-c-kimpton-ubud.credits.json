@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-06-c-kimpton-ubud",
+ "duration": 18.2,
+ "credits": [
+  {
+   "scene": 1,
+   "query": "ubud",
+   "pixabay_id": 293696,
+   "page": "https://pixabay.com/videos/id-293696/",
+   "user": "NTGDroneMedia",
+   "tags": "bali, ubud, rice fields, rice terraces, aerial view, drone view, tropical, palm trees, indonesia, countryside, rural, landscape, green fields, travel, asia",
+   "kind": "video"
+  },
+  {
+   "scene": 2,
+   "query": "ubud palace",
+   "pixabay_id": 179218,
+   "page": "https://pixabay.com/videos/id-179218/",
+   "user": "Zorikito",
+   "tags": "villa, terraces, rice fields, bali, ubud, bungalow, nature",
+   "kind": "video"
+  },
+  {
+   "scene": 3,
+   "query": "ubud jungle river",
+   "pixabay_id": 191354,
+   "page": "https://pixabay.com/videos/id-191354/",
+   "user": "fifthplanett",
+   "tags": "volcano, mountain, jungle, aerial, drone, forest, palm trees, island, exotic, bali, nature, indonesia",
+   "kind": "video"
+  },
+  {
+   "scene": 4,
+   "query": "ubud rice terrace",
+   "pixabay_id": 179220,
+   "page": "https://pixabay.com/videos/id-179220/",
+   "user": "Zorikito",
+   "tags": "terraces, rice, villa, bungalow, bali, ubud, nature, landscape",
+   "kind": "video"
+  },
+  {
+   "scene": 5,
+   "query": "ubud temple",
+   "pixabay_id": 341198,
+   "page": "https://pixabay.com/videos/id-341198/",
+   "user": "timeworx",
+   "tags": "bali, indonesia, sebatu, drone, tegallalang, dji, ubud, tropical, paddy",
+   "kind": "video"
+  },
+  {
+   "scene": 6,
+   "query": "ubud rice field",
+   "pixabay_id": 37663,
+   "page": "https://pixabay.com/videos/id-37663/",
+   "user": "Ronin_Studio_Munich",
+   "tags": "rice, farmer, field, rice field, indonesia, bali, asia, agriculture, terraces, farm, landscape, travel, mountain, countryside",
+   "kind": "video"
+  },
+  {
+   "scene": 7,
+   "query": "ubud",
+   "pixabay_id": 179216,
+   "page": "https://pixabay.com/videos/id-179216/",
+   "user": "Zorikito",
+   "tags": "villa, bungalows, terraces, rice, ubud, bali, nature",
+   "kind": "video"
+  }
+ ],
+ "license": "Pixabay Content License (상업 이용·출처 표기 불필요)"
+}

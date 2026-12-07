@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-07-hochiminh-night-flights",
+ "duration": 15.6,
+ "credits": [
+  {
+   "scene": 1,
+   "query": "saigon night city",
+   "pixabay_id": 188591,
+   "page": "https://pixabay.com/videos/id-188591/",
+   "user": "thuanvo",
+   "tags": "street, road, traffic, night, motorcycles, cars, buses, travel, trip, city, saigon",
+   "kind": "video"
+  },
+  {
+   "scene": 2,
+   "query": "saigon airport",
+   "pixabay_id": 14385,
+   "page": "https://pixabay.com/videos/id-14385/",
+   "user": "kieutruongphoto",
+   "tags": "saigon, landscape, vietnam, travel, light, city, cityscape",
+   "kind": "video"
+  },
+  {
+   "scene": 3,
+   "query": "saigon street night",
+   "pixabay_id": 277251,
+   "page": "https://pixabay.com/videos/id-277251/",
+   "user": "solidkim",
+   "tags": "sky, night, sunset, water, landscape, vietnam, saigon, hochiminh, city, street, landmark81, skyscrapers",
+   "kind": "video"
+  },
+  {
+   "scene": 4,
+   "query": "saigon skyline",
+   "pixabay_id": 287993,
+   "page": "https://pixabay.com/videos/id-287993/",
+   "user": "tranchuong07",
+   "tags": "bitexco, ho chi minh city, saigon, vietnam, skyline, skyscraper, building, district 1",
+   "kind": "video"
+  },
+  {
+   "scene": 5,
+   "query": "saigon river night",
+   "pixabay_id": 86235,
+   "page": "https://pixabay.com/videos/id-86235/",
+   "user": "skyscrappers",
+   "tags": "river, sunset, building, tower, travel, night, saigon, vietnam, asia, city, architecture, opera, scene, culture",
+   "kind": "video"
+  },
+  {
+   "scene": 6,
+   "query": "saigon city lights",
+   "pixabay_id": 247835,
+   "page": "https://pixabay.com/videos/id-247835/",
+   "user": "solidkim",
+   "tags": "nature, light, sky, sunset, saigon, vietnam, city, architecture, building, hochiminh",
+   "kind": "video"
+  }
+ ],
+ "license": "Pixabay Content License (상업 이용·출처 표기 불필요)"
+}

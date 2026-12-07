@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-08-us-parks-tour-fee",
+ "duration": 18.2,
+ "credits": [
+  {
+   "scene": 1,
+   "query": "grand canyon",
+   "pixabay_id": 185678,
+   "page": "https://pixabay.com/videos/id-185678/",
+   "user": "阿图赫",
+   "tags": "grand canyon, river, mountains, nature, hd wallpaper",
+   "kind": "video"
+  },
+  {
+   "scene": 2,
+   "query": "zion national park",
+   "pixabay_id": 177223,
+   "page": "https://pixabay.com/videos/id-177223/",
+   "user": "Matthias_Groeneveld",
+   "tags": "morning, fog, national park, netherlands, drenthe, dwingelderveld, nature, scenic, landscape, aerial, drone, 4k",
+   "kind": "video"
+  },
+  {
+   "scene": 3,
+   "query": "grand canyon road",
+   "pixabay_id": 381,
+   "page": "https://pixabay.com/videos/id-381/",
+   "user": "FlickrVideos",
+   "tags": "grand canyon, clouds, mountains, mist, fog, usa, america, arizona, utah, rock formations, rock, nature, landscape, evening, dark",
+   "kind": "video"
+  },
+  {
+   "scene": 4,
+   "query": "canyon road trip",
+   "pixabay_id": 129353,
+   "page": "https://pixabay.com/videos/id-129353/",
+   "user": "Shujrah",
+   "tags": "road, canyon, sky, clouds, protection, africa, landscape",
+   "kind": "video"
+  },
+  {
+   "scene": 5,
+   "query": "grand canyon sunset",
+   "pixabay_id": 227559,
+   "page": "https://pixabay.com/videos/id-227559/",
+   "user": "Ambient_Nature_Atmosphere",
+   "tags": "canyon, grand canyon, valley, lake, rocks, forest, woods, mountains, dawn, sunrise, alpine, alps, dolomites, park, stream, nature, italy, landscape",
+   "kind": "video"
+  },
+  {
+   "scene": 6,
+   "query": "tour bus canyon",
+   "pixabay_id": 81520,
+   "page": "https://pixabay.com/videos/id-81520/",
+   "user": "Kililla",
+   "tags": "mountain, canyon, trees, panorama, nature, america, landscape",
+   "kind": "video"
+  },
+  {
+   "scene": 7,
+   "query": "grand canyon view",
+   "pixabay_id": 186517,
+   "page": "https://pixabay.com/videos/id-186517/",
+   "user": "lithepictures",
+   "tags": "lake, canyon, kremaston lake, kremaston, view, nature, autumn, water, greece, central greece, krikeliotis canyon, krikeliotis, landscape",
+   "kind": "video"
+  }
+ ],
+ "license": "Pixabay Content License (상업 이용·출처 표기 불필요)"
+}

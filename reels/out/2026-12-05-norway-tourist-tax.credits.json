@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-05-norway-tourist-tax",
+ "duration": 15.6,
+ "credits": [
+  {
+   "scene": 1,
+   "query": "tromso aurora",
+   "pixabay_id": 36084,
+   "page": "https://pixabay.com/videos/id-36084/",
+   "user": "minehart",
+   "tags": "tromso, norway, landscape, scandinavia, winter, mountain, arctic, sky, europe, sea, travel, snow, northern lights, beautiful, fjord, scenic, norwegian, water, view, coast, storsteinen",
+   "kind": "video"
+  },
+  {
+   "scene": 2,
+   "query": "lofoten winter",
+   "pixabay_id": 36786,
+   "page": "https://pixabay.com/videos/id-36786/",
+   "user": "AntonioMorenilla",
+   "tags": "mountain, lake, snow, lofoten, norway, boats",
+   "kind": "video"
+  },
+  {
+   "scene": 3,
+   "query": "tromso city",
+   "pixabay_id": 36085,
+   "page": "https://pixabay.com/videos/id-36085/",
+   "user": "minehart",
+   "tags": "tromso, norway, landscape, scandinavia, winter, mountain, arctic, sky, europe, sea, travel, snow, northern lights, beautiful, fjord, scenic, norwegian, water, view, coast, storsteinen",
+   "kind": "video"
+  },
+  {
+   "scene": 4,
+   "query": "norway snow house",
+   "pixabay_id": 319743,
+   "page": "https://pixabay.com/videos/id-319743/",
+   "user": "tham_ms",
+   "tags": "fox, animal, nature, wildlife, winter, wild, snow, mammal, wilderness, predator, painting, white, forest, norway",
+   "kind": "video"
+  },
+  {
+   "scene": 5,
+   "query": "geiranger fjord",
+   "pixabay_id": 130866,
+   "page": "https://pixabay.com/videos/id-130866/",
+   "user": "Michi_aus_Hopsten",
+   "tags": "mountains, sunrise, fjord, norway, drone",
+   "kind": "video"
+  },
+  {
+   "scene": 6,
+   "query": "norway northern lights",
+   "pixabay_id": 166292,
+   "page": "https://pixabay.com/videos/id-166292/",
+   "user": "6696758",
+   "tags": "aurora borealis, northern lights, lights, sky, polarlight, norway, lights on sky",
+   "kind": "video"
+  }
+ ],
+ "license": "Pixabay Content License (상업 이용·출처 표기 불필요)"
+}
