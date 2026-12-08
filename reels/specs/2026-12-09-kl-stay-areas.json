@@ -33,7 +33,8 @@
    ],
    "query": "kuala lumpur monorail",
    "sub": "KLIA 익스프레스 · 첫차 새벽 5시",
-   "text": "공항열차 종점\nKL 센트럴 ==28분=="
+   "text": "공항열차 종점\nKL 센트럴 ==28분==",
+   "pixabay_id": 272812
   },
   {
    "fallback": [
@@ -71,7 +72,8 @@
    ],
    "query": "kuala lumpur street",
    "sub": "지금 RM55 · 관광세 1실 1박 RM10",
-   "text": "1월부터 공항열차\n편도 ==RM65=="
+   "text": "1월부터 공항열차\n편도 ==RM65==",
+   "pixabay_id": 279955
   },
   {
    "fallback": [
@@ -81,9 +83,9 @@
    "query": "kuala lumpur skyline sunset",
    "sub": "여디고 · 여행 어디로 갈까?",
    "text": "저장해 두고\n예약할 때 꺼내 보기",
-   "pixabay_id": 272812
+   "pixabay_id": 272813
   }
  ],
  "title": "쿠알라룸푸르 숙소, 3곳 중 하나",
- "rev": 2
+ "rev": 3
 }
