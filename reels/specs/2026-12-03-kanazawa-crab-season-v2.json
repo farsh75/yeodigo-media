@@ -36,7 +36,8 @@
    "kicker": "12월에 가나자와 가는 분",
    "query": "snow crab",
    "sub": "수컷은 3월 20일까지",
-   "text": "암컷 대게 철,\n==12월 29일== 끝"
+   "text": "암컷 대게 철,\n==12월 29일== 끝",
+   "pixabay_id": 4766773
   },
   {
    "fallback": [
@@ -46,7 +47,8 @@
    ],
    "query": "crab market",
    "sub": "대게 철은 11월 6일 시작",
-   "text": "둘 다 먹으려면\n==12월== 안에"
+   "text": "둘 다 먹으려면\n==12월== 안에",
+   "pixabay_id": 601574
   },
   {
    "fallback": [
@@ -56,7 +58,8 @@
    ],
    "query": "boiled crab",
    "sub": "가타마치 식당 예 · 조리비 포함",
-   "text": "수컷 한 마리\n==1.8만 엔==부터"
+   "text": "수컷 한 마리\n==1.8만 엔==부터",
+   "pixabay_id": 4173399
   },
   {
    "fallback": [
@@ -65,7 +68,8 @@
    ],
    "query": "crab legs",
    "sub": "공항버스로 가나자와역 약 40분",
-   "text": "인천→고마쓰\n매일 ==1편=="
+   "text": "인천→고마쓰\n매일 ==1편==",
+   "pixabay_id": 19745
   },
   {
    "fallback": [
@@ -74,7 +78,8 @@
    ],
    "query": "seafood market crab",
    "sub": "가게마다 그날 가격이 다를 수 있음",
-   "text": "게 가격은 바뀜,\n예약 때 확인"
+   "text": "게 가격은 바뀜,\n예약 때 확인",
+   "pixabay_id": 5908170
   },
   {
    "fallback": [
@@ -83,10 +88,11 @@
    ],
    "query": "crab seafood",
    "sub": "여디고 · 여행 어디로 갈까?",
-   "text": "저장해 두고\n예약할 때 꺼내 보기"
+   "text": "저장해 두고\n예약할 때 꺼내 보기",
+   "pixabay_id": 4952613
   }
  ],
  "title": "가나자와 암컷 대게 철, 12월 29일 끝",
- "rev": 2,
+ "rev": 3,
  "media": "photo"
 }
