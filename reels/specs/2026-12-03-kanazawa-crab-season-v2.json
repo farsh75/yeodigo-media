@@ -10,7 +10,14 @@
   "osaka",
   "sapporo",
   "seoul",
-  "hokkaido"
+  "hokkaido",
+  "beach",
+  "sand",
+  "wildlife",
+  "animal",
+  "underwater",
+  "ghost crab",
+  "shore crab"
  ],
  "from_item": "2026-12-03-a-instagram-1",
  "id": "2026-12-03-kanazawa-crab-season-v2",
@@ -79,5 +86,7 @@
    "text": "저장해 두고\n예약할 때 꺼내 보기"
   }
  ],
- "title": "가나자와 암컷 대게 철, 12월 29일 끝"
+ "title": "가나자와 암컷 대게 철, 12월 29일 끝",
+ "rev": 2,
+ "media": "photo"
 }
