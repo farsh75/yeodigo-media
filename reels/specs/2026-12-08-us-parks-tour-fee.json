@@ -1,9 +1,13 @@
 {
  "exclude": [
   "china",
+  "croatia",
+  "greece",
   "iceland",
-  "norway",
-  "mars"
+  "kremaston",
+  "mars",
+  "netherlands",
+  "norway"
  ],
  "from_item": "2026-12-08-b-instagram-1",
  "id": "2026-12-08-us-parks-tour-fee",
@@ -21,7 +25,8 @@
    "kicker": "미국 서부 국립공원 투어 가는 분",
    "query": "grand canyon",
    "sub": "2027년 1월 1일부터 · 16세 이상",
-   "text": "투어로 가면 패스 있어도\n1인 ==100달러=="
+   "text": "투어로 가면 패스 있어도\n1인 ==100달러==",
+   "pixabay_id": 380
   },
   {
    "fallback": [
@@ -30,7 +35,8 @@
    ],
    "query": "zion national park",
    "sub": "그랜드캐니언·요세미티·옐로스톤·자이언 등",
-   "text": "대상 공원\n==11곳=="
+   "text": "대상 공원\n==11곳==",
+   "pixabay_id": 50032
   },
   {
    "fallback": [
@@ -39,14 +45,15 @@
    ],
    "query": "grand canyon road",
    "sub": "연간 패스 250달러 · 투어 참가자는 면제 안 됨",
-   "text": "자기 차면 패스 한 장\n일행 모두 ==0달러=="
+   "text": "자기 차면 패스 한 장\n일행 모두 ==0달러==",
+   "pixabay_id": 129353
   },
   {
    "fallback": [
     "desert road car",
     "arizona road"
    ],
-   "query": "canyon road trip",
+   "query": "utah desert road",
    "sub": "패스 250달러면 150달러 이득",
    "text": "렌터카 어른 둘, 2곳이면\n비거주자 요금 ==400달러=="
   },
@@ -55,7 +62,7 @@
     "canyon sunset",
     "arizona sunset"
    ],
-   "query": "grand canyon sunset",
+   "query": "monument valley sunset",
    "sub": "16세부터 1인 100달러 · 공원마다",
    "text": "15세 이하는\n==0달러=="
   },
@@ -64,7 +71,7 @@
     "bus desert road",
     "grand canyon parking"
    ],
-   "query": "tour bus canyon",
+   "query": "arizona canyon",
    "sub": "예약 전 투어사에 묻기",
    "text": "투어 요금에\n==100달러== 들어 있나"
   },
@@ -75,8 +82,10 @@
    ],
    "query": "grand canyon view",
    "sub": "여디고 · 여행 어디로 갈까?",
-   "text": "저장해 두고\n예약할 때 꺼내 보기"
+   "text": "저장해 두고\n예약할 때 꺼내 보기",
+   "pixabay_id": 166524
   }
  ],
- "title": "미국 국립공원 투어, 패스 있어도 1인 100달러"
+ "title": "미국 국립공원 투어, 패스 있어도 1인 100달러",
+ "rev": 2
 }

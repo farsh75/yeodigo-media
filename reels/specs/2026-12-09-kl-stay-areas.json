@@ -1,9 +1,13 @@
 {
  "exclude": [
-  "singapore",
   "bangkok",
+  "beach",
   "china",
-  "dubai"
+  "dubai",
+  "italy",
+  "rome",
+  "singapore",
+  "turtle"
  ],
  "from_item": "2026-12-09-c-instagram-1",
  "id": "2026-12-09-kl-stay-areas",
@@ -24,10 +28,10 @@
   },
   {
    "fallback": [
-    "kuala lumpur monorail",
-    "kuala lumpur station"
+    "kuala lumpur traffic",
+    "kuala lumpur"
    ],
-   "query": "kuala lumpur train",
+   "query": "kuala lumpur monorail",
    "sub": "KLIA 익스프레스 · 첫차 새벽 5시",
    "text": "공항열차 종점\nKL 센트럴 ==28분=="
   },
@@ -38,7 +42,8 @@
    ],
    "query": "kuala lumpur night",
    "sub": "숙소는 출발일 날짜부터",
-   "text": "부산 토·일 편\n새벽 2시 도착, 첫차 ==05:00=="
+   "text": "부산 토·일 편\n새벽 2시 도착, 첫차 ==05:00==",
+   "pixabay_id": 272813
   },
   {
    "fallback": [
@@ -47,7 +52,8 @@
    ],
    "query": "petronas towers",
    "sub": "KL 센트럴에서 LRT 직통",
-   "text": "첫 방문·야경은\nKLCC"
+   "text": "첫 방문·야경은\nKLCC",
+   "pixabay_id": 114731
   },
   {
    "fallback": [
@@ -63,7 +69,7 @@
     "kuala lumpur traffic",
     "kuala lumpur skyline"
    ],
-   "query": "kuala lumpur city",
+   "query": "kuala lumpur street",
    "sub": "지금 RM55 · 관광세 1실 1박 RM10",
    "text": "1월부터 공항열차\n편도 ==RM65=="
   },
@@ -74,8 +80,10 @@
    ],
    "query": "kuala lumpur skyline sunset",
    "sub": "여디고 · 여행 어디로 갈까?",
-   "text": "저장해 두고\n예약할 때 꺼내 보기"
+   "text": "저장해 두고\n예약할 때 꺼내 보기",
+   "pixabay_id": 272812
   }
  ],
- "title": "쿠알라룸푸르 숙소, 3곳 중 하나"
+ "title": "쿠알라룸푸르 숙소, 3곳 중 하나",
+ "rev": 2
 }
