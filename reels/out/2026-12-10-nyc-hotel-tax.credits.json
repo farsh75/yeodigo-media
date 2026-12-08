@@ -5,10 +5,10 @@
   {
    "scene": 1,
    "query": "new york street night",
-   "pixabay_id": 7260,
-   "page": "https://pixabay.com/videos/id-7260/",
+   "pixabay_id": 10836,
+   "page": "https://pixabay.com/videos/id-10836/",
    "user": "Coverr-Free-Footage",
-   "tags": "New York City, Brooklyn Bridge, Manhattan, night, cityscape, skyline, suspension bridge, architecture, skyscraper, waterfront, East River, promenade, visitor, silhouette, illumination, urban, tourism, travel, evening, window light",
+   "tags": "Broadway, Manhattan, New York City, street, intersection, crosswalk, pedestrian, car, school bus, traffic, traffic light, road sign, one-way street, urban, downtown, building, architecture, cityscape, walking, overcast, United States, W Broadway sign",
    "kind": "video"
   },
   {
@@ -23,10 +23,10 @@
   {
    "scene": 3,
    "query": "new york taxi street",
-   "pixabay_id": 29885,
-   "page": "https://pixabay.com/videos/id-29885/",
-   "user": "Dan_Kaesler",
-   "tags": "New York, city street, yellow taxi, taxicab, pedestrian, commuter, city, Manhattan, United States, road, asphalt, manhole cover, road marking, traffic, low angle, shallow depth of field, blur, city life, downtown, street scene",
+   "pixabay_id": 129,
+   "page": "https://pixabay.com/videos/id-129/",
+   "user": "Coverr-Free-Footage",
+   "tags": "New York, taxi, yellow cab, street, traffic, car, city, building, urban, dusk, blue hour, evening, road, intersection, pedestrian, truck, crosswalk, high-angle view, motion blur, downtown, traffic jam",
    "kind": "video"
   },
   {
@@ -50,10 +50,10 @@
   {
    "scene": 6,
    "query": "new york city night",
-   "pixabay_id": 19799,
-   "page": "https://pixabay.com/videos/id-19799/",
-   "user": "Prettysleepy",
-   "tags": "Brooklyn Bridge, Manhattan, New York City, skyline, cityscape, river, water, night, city light, reflection, skyscraper, bridge, urban, waterfront, architecture, evening, purple, cinemagraph, East River, USA",
+   "pixabay_id": 7260,
+   "page": "https://pixabay.com/videos/id-7260/",
+   "user": "Coverr-Free-Footage",
+   "tags": "New York City, Brooklyn Bridge, Manhattan, night, cityscape, skyline, suspension bridge, architecture, skyscraper, waterfront, East River, promenade, visitor, silhouette, illumination, urban, tourism, travel, evening, window light",
    "kind": "video"
   }
  ],
