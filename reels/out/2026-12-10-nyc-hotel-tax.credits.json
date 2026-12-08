@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-10-nyc-hotel-tax",
+ "duration": 15.6,
+ "credits": [
+  {
+   "scene": 1,
+   "query": "new york street night",
+   "pixabay_id": 7260,
+   "page": "https://pixabay.com/videos/id-7260/",
+   "user": "Coverr-Free-Footage",
+   "tags": "New York City, Brooklyn Bridge, Manhattan, night, cityscape, skyline, suspension bridge, architecture, skyscraper, waterfront, East River, promenade, visitor, silhouette, illumination, urban, tourism, travel, evening, window light",
+   "kind": "video"
+  },
+  {
+   "scene": 2,
+   "query": "manhattan skyline",
+   "pixabay_id": 231177,
+   "page": "https://pixabay.com/videos/id-231177/",
+   "user": "TungArt7",
+   "tags": "buildings, skyscrapers, city, skyline, architecture, downtown, urban, sky, business, cityscape, new york, manhattan, office, tower, nyc, usa",
+   "kind": "video"
+  },
+  {
+   "scene": 3,
+   "query": "new york taxi street",
+   "pixabay_id": 29885,
+   "page": "https://pixabay.com/videos/id-29885/",
+   "user": "Dan_Kaesler",
+   "tags": "New York, city street, yellow taxi, taxicab, pedestrian, commuter, city, Manhattan, United States, road, asphalt, manhole cover, road marking, traffic, low angle, shallow depth of field, blur, city life, downtown, street scene",
+   "kind": "video"
+  },
+  {
+   "scene": 4,
+   "query": "times square new york",
+   "pixabay_id": 121994,
+   "page": "https://pixabay.com/videos/id-121994/",
+   "user": "Sarowar2222",
+   "tags": "times square, nyc, walk, new york, times square tour, times square new york city, times square 4k, new york times square",
+   "kind": "video"
+  },
+  {
+   "scene": 5,
+   "query": "new york winter street",
+   "pixabay_id": 1366,
+   "page": "https://pixabay.com/videos/id-1366/",
+   "user": "Activedia",
+   "tags": "statue of liberty, liberty, statue, freedom, america, usa, monument, city, york, new, sky, symbol, torch, blue, independence, travel, island, landmark, tourism, manhattan, copper, architecture, green, nyc, crown, lady, river, democracy, united, us, famous, icon, harbor, national, scenic, immigration, ny",
+   "kind": "video"
+  },
+  {
+   "scene": 6,
+   "query": "new york city night",
+   "pixabay_id": 19799,
+   "page": "https://pixabay.com/videos/id-19799/",
+   "user": "Prettysleepy",
+   "tags": "Brooklyn Bridge, Manhattan, New York City, skyline, cityscape, river, water, night, city light, reflection, skyscraper, bridge, urban, waterfront, architecture, evening, purple, cinemagraph, East River, USA",
+   "kind": "video"
+  }
+ ],
+ "license": "Pixabay Content License (상업 이용·출처 표기 불필요)"
+}
