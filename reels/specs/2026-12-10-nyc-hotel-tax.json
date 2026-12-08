@@ -1,0 +1,73 @@
+{
+ "exclude": [
+  "london",
+  "chicago",
+  "toronto",
+  "paris",
+  "las vegas"
+ ],
+ "from_item": "2026-12-10-a-instagram-1",
+ "id": "2026-12-10-nyc-hotel-tax",
+ "place": [
+  "new york",
+  "manhattan"
+ ],
+ "scenes": [
+  {
+   "fallback": [
+    "manhattan night",
+    "new york city winter"
+   ],
+   "kicker": "뉴욕 호텔 예약하는 분",
+   "query": "new york street night",
+   "sub": "객실 1,000달러 + 세금",
+   "text": "250달러 호텔 4박\n세금 ==161.5달러=="
+  },
+  {
+   "fallback": [
+    "new york skyline",
+    "new york city aerial"
+   ],
+   "query": "manhattan skyline",
+   "sub": "판매세 8.875% + 점유세 5.875%",
+   "text": "객실값에 바로 붙는 세율\n==14.75%=="
+  },
+  {
+   "fallback": [
+    "manhattan street",
+    "new york avenue"
+   ],
+   "query": "new york taxi street",
+   "sub": "시 정액 2달러 + 주 단위 요금 1.5달러",
+   "text": "1박마다\n==3.5달러== 더"
+  },
+  {
+   "fallback": [
+    "new york lights",
+    "manhattan night street"
+   ],
+   "query": "times square new york",
+   "sub": "객실 1개 · 2026년 12월 세율",
+   "text": "250달러 × 4박\n세금만 ==161.5달러=="
+  },
+  {
+   "fallback": [
+    "manhattan snow",
+    "new york city winter"
+   ],
+   "query": "new york winter street",
+   "sub": "뉴욕시 규칙 · 2026.2.21부터 · 세금은 따로일 수",
+   "text": "의무 수수료는\n광고 가격 안에"
+  },
+  {
+   "fallback": [
+    "manhattan skyline night",
+    "brooklyn bridge night"
+   ],
+   "query": "new york city night",
+   "sub": "여디고 · 여행 어디로 갈까?",
+   "text": "저장해 두고\n예약할 때 꺼내 보기"
+  }
+ ],
+ "title": "뉴욕 호텔 1박 250달러, 4박 결제는 1,161.5달러"
+}
