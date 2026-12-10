@@ -14,15 +14,6 @@
   {
    "scene": 2,
    "query": "rome train station",
-   "pixabay_id": 1003,
-   "page": "https://pixabay.com/videos/id-1003/",
-   "user": "Coverr-Free-Footage",
-   "tags": "subway, metro, train, station, platform, railway, transit, urban, underground, motion blur, black-and-white, monochrome, passing, transportation, public transport, bench, empty, city, travel, railcar",
-   "kind": "video"
-  },
-  {
-   "scene": 3,
-   "query": "rome taxi street",
    "pixabay_id": 163930,
    "page": "https://pixabay.com/videos/id-163930/",
    "user": "furiocapozzi",
@@ -30,30 +21,39 @@
    "kind": "video"
   },
   {
+   "scene": 3,
+   "query": "rome taxi street",
+   "pixabay_id": 142369,
+   "page": "https://pixabay.com/videos/id-142369/",
+   "user": "GIUSEPPE-DE-BERGOLIS",
+   "tags": "Rome, Italy, historic center, old town, street, narrow street, cobblestone, parked car, automobile, archway, historic building, architecture, facade, urban, cityscape, European city, alley, perspective, daylight, travel",
+   "kind": "video"
+  },
+  {
    "scene": 4,
    "query": "rome colosseum evening",
-   "pixabay_id": 148594,
-   "page": "https://pixabay.com/videos/id-148594/",
-   "user": "Domka_1611",
-   "tags": "fire, evening, nature, forest, autumn, romance, love",
+   "pixabay_id": 272520,
+   "page": "https://pixabay.com/videos/id-272520/",
+   "user": "TungArt7",
+   "tags": "coli, architecture, ancient, rome, old, italy, city, travel, stone, history, historical, amphitheatre, tourist attraction, stadium, ruins, roman, drone, arena, arch, aerial, tourism, italian, historic, famous",
    "kind": "video"
   },
   {
    "scene": 5,
    "query": "rome night lights",
-   "pixabay_id": 7260,
-   "page": "https://pixabay.com/videos/id-7260/",
-   "user": "Coverr-Free-Footage",
-   "tags": "New York City, Brooklyn Bridge, Manhattan, night, cityscape, skyline, suspension bridge, architecture, skyscraper, waterfront, East River, promenade, visitor, silhouette, illumination, urban, tourism, travel, evening, window light",
+   "pixabay_id": 126928,
+   "page": "https://pixabay.com/videos/id-126928/",
+   "user": "Kmeel_com",
+   "tags": "Castel Sant'Angelo, Rome, Italy, castle, fortress, bridge, angel statue, statue, night, illumination, historic, architecture, landmark, tourist, river, cityscape, Europe, monument, travel, urban, stone, evening",
    "kind": "video"
   },
   {
    "scene": 6,
-   "query": "rome rooftops",
-   "pixabay_id": 173361,
-   "page": "https://pixabay.com/videos/id-173361/",
-   "user": "OleksandrPidvalnyi",
-   "tags": "church, basilica di santa maria maggiore, rome, basilica, bergamo, architecture, italy, old, travel, history, ancient",
+   "query": "vatican st peters",
+   "pixabay_id": 113110,
+   "page": "https://pixabay.com/videos/id-113110/",
+   "user": "fabionegozio",
+   "tags": "Vatican, Rome, Italy, St Peter's Basilica, basilica, dome, fountain, water, waterfall, architecture, baroque, church, Catholicism, landmark, tourism, travel, sunlight, blue sky, statue, stone building, water flowing from a fountain",
    "kind": "video"
   }
  ],
