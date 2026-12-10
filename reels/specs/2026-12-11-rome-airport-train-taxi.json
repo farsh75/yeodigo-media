@@ -30,7 +30,8 @@
       ],
       "query": "rome train station",
       "sub": "레오나르도 익스프레스 · 어른 14유로",
-      "text": "테르미니역까지 논스톱\n==32분=="
+      "text": "테르미니역까지 논스톱\n==32분==",
+      "pixabay_id": 163930
     },
     {
       "fallback": [
@@ -39,7 +40,8 @@
       ],
       "query": "rome taxi street",
       "sub": "인원 아닌 차 한 대 요금 · 참피노 40유로",
-      "text": "택시는 성벽 안까지\n정액 ==55유로=="
+      "text": "택시는 성벽 안까지\n정액 ==55유로==",
+      "pixabay_id": 142369
     },
     {
       "fallback": [
@@ -48,7 +50,8 @@
       ],
       "query": "rome colosseum evening",
       "sub": "4장 묶음 · 택시와 15유로 차이",
-      "text": "어른 3~4명이면\n기차 ==40유로=="
+      "text": "어른 3~4명이면\n기차 ==40유로==",
+      "pixabay_id": 272520
     },
     {
       "fallback": [
@@ -57,17 +60,19 @@
       ],
       "query": "rome night lights",
       "sub": "12월 12일까지 시간표 · 13일부터 새 시간표",
-      "text": "저녁 도착이어도\n막차 ==23:53=="
+      "text": "저녁 도착이어도\n막차 ==23:53==",
+      "pixabay_id": 126928
     },
     {
       "fallback": [
-        "rome city view",
+        "rome aerial",
         "rome panorama"
       ],
-      "query": "rome rooftops",
+      "query": "vatican st peters",
       "sub": "여디고 · 여행 어디로 갈까?",
       "text": "저장해 두고\n예약할 때 꺼내 보기"
     }
   ],
-  "title": "로마 공항에서 시내, 둘이면 기차 28유로 · 택시 55유로"
+  "title": "로마 공항에서 시내, 둘이면 기차 28유로 · 택시 55유로",
+  "rev": 2
 }
