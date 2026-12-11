@@ -1,0 +1,86 @@
+{
+  "exclude": [
+    "osaka",
+    "bangkok",
+    "seoul",
+    "dubai"
+  ],
+  "from_item": "2026-12-12-a-instagram-1",
+  "id": "2026-12-12-new-hotels-winter",
+  "place": [
+    "kyoto",
+    "hakone",
+    "tokyo",
+    "singapore",
+    "kuala lumpur",
+    "bali",
+    "ubud"
+  ],
+  "scenes": [
+    {
+      "fallback": [
+        "kyoto city",
+        "kyoto street"
+      ],
+      "kicker": "올겨울 새 호텔 찾는 분",
+      "query": "kyoto station night",
+      "sub": "10월 말~12월 개장 · 인천 직항 도시",
+      "text": "새로 여는 호텔 6곳\n1박 ==1.5만 엔==부터"
+    },
+    {
+      "fallback": [
+        "hakone mountain",
+        "hot spring steam"
+      ],
+      "query": "hakone onsen",
+      "sub": "호텔 더 미쓰이 하코네 · 12월 15일",
+      "text": "하코네 126실\n모두 ==온천== 욕조"
+    },
+    {
+      "fallback": [
+        "tokyo night",
+        "tokyo street"
+      ],
+      "query": "tokyo meguro",
+      "sub": "가조엔 도쿄 · 60실 · 12월 3일 재개장",
+      "text": "도쿄 메구로\n모두 ==70㎡== 넘는 방"
+    },
+    {
+      "fallback": [
+        "singapore city night",
+        "singapore skyline"
+      ],
+      "query": "singapore orchard road",
+      "sub": "노마드 싱가포르 · 서머셋역 3분",
+      "text": "싱가포르 오차드\n세금 전 ==S$516=="
+    },
+    {
+      "fallback": [
+        "kuala lumpur night",
+        "kuala lumpur city"
+      ],
+      "query": "kuala lumpur skyline",
+      "sub": "월도프 아스토리아 · 268실 모두 스위트",
+      "text": "쿠알라룸푸르\n가장 작은 방 ==80㎡=="
+    },
+    {
+      "fallback": [
+        "bali ubud",
+        "ubud jungle"
+      ],
+      "query": "ubud rice terrace",
+      "sub": "킴튼 순타야 발리 우붓 · 세금 포함 40만 원대",
+      "text": "우붓 왕궁까지\n==0.7km=="
+    },
+    {
+      "fallback": [
+        "bali beach",
+        "tropical sunset"
+      ],
+      "query": "bali sunset",
+      "sub": "여디고 · 여행 어디로 갈까?",
+      "text": "저장해 두고\n예약할 때 꺼내 보기"
+    }
+  ],
+  "title": "올겨울 새로 여는 호텔 6곳, 교토역 1.5만 엔~하코네 객실 온천"
+}
