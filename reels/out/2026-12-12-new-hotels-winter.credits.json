@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-12-new-hotels-winter",
+ "duration": 18.2,
+ "credits": [
+  {
+   "scene": 1,
+   "query": "kyoto station night",
+   "pixabay_id": 214940,
+   "page": "https://pixabay.com/videos/id-214940/",
+   "user": "Kanenori",
+   "tags": "temple, pond, garden, kinkakuji temple, snow, kyoto, winter, japan garden, japan",
+   "kind": "video"
+  },
+  {
+   "scene": 2,
+   "query": "hakone onsen",
+   "pixabay_id": 277006,
+   "page": "https://pixabay.com/videos/id-277006/",
+   "user": "DijiStudios",
+   "tags": "singapore, singapore travel, singapore travel guide, singapore travel tips, singapore food, things to do in singapore, travel singapore, singapore economy, singapore attractions, singapore 2025, singapore news, gardens by the bay singapore, singapore guide, visit singapore, food in singapore, singapore trade news, best singapore travel tips, singapore 4k, singapore pm, best things to do in singapore, singapore vlog, us vs singapore, singapore city, singapore 2024",
+   "kind": "video"
+  },
+  {
+   "scene": 3,
+   "query": "tokyo meguro",
+   "pixabay_id": 211067,
+   "page": "https://pixabay.com/videos/id-211067/",
+   "user": "Kanenori",
+   "tags": "radio tower, night view, tokyo sky tree, illumination, train, tokyo, japan, earthquake-resistant design",
+   "kind": "video"
+  },
+  {
+   "scene": 4,
+   "query": "singapore orchard road",
+   "pixabay_id": 256522,
+   "page": "https://pixabay.com/videos/id-256522/",
+   "user": "MagicTV",
+   "tags": "night, traffic, road, cars, singapore, asia",
+   "kind": "video"
+  },
+  {
+   "scene": 5,
+   "query": "kuala lumpur skyline",
+   "pixabay_id": 279955,
+   "page": "https://pixabay.com/videos/id-279955/",
+   "user": "fifthplanett",
+   "tags": "kuala lumpur, petronas, malaysia, skyscraper, building, city, architecture, urban, tower, aerial view, dawn, development, downtown, finance, financial, flight, over, panorama, popular, skyline",
+   "kind": "video"
+  },
+  {
+   "scene": 6,
+   "query": "ubud rice terrace",
+   "pixabay_id": 293696,
+   "page": "https://pixabay.com/videos/id-293696/",
+   "user": "NTGDroneMedia",
+   "tags": "bali, ubud, rice fields, rice terraces, aerial view, drone view, tropical, palm trees, indonesia, countryside, rural, landscape, green fields, travel, asia",
+   "kind": "video"
+  },
+  {
+   "scene": 7,
+   "query": "bali sunset",
+   "pixabay_id": 37664,
+   "page": "https://pixabay.com/videos/id-37664/",
+   "user": "Ronin_Studio_Munich",
+   "tags": "rice, farmer, rice field, rice terrace, agriculture, cultivation, Bali, Indonesia, rural, landscape, sunrise, mist, sunlight, tropical, palm tree, hut, green, hillside, field, farming",
+   "kind": "video"
+  }
+ ],
+ "license": "Pixabay Content License (상업 이용·출처 표기 불필요)"
+}
