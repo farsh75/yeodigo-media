@@ -16,6 +16,7 @@
     "bali",
     "ubud"
   ],
+  "rev": 2,
   "scenes": [
     {
       "fallback": [
@@ -29,10 +30,10 @@
     },
     {
       "fallback": [
-        "hakone mountain",
-        "hot spring steam"
+        "hot spring steam",
+        "mount fuji lake"
       ],
-      "query": "hakone onsen",
+      "query": "lake ashi hakone",
       "sub": "호텔 더 미쓰이 하코네 · 12월 15일",
       "text": "하코네 126실\n모두 ==온천== 욕조"
     },
@@ -41,6 +42,7 @@
         "tokyo night",
         "tokyo street"
       ],
+      "pixabay_id": 243075,
       "query": "tokyo meguro",
       "sub": "가조엔 도쿄 · 60실 · 12월 3일 재개장",
       "text": "도쿄 메구로\n모두 ==70㎡== 넘는 방"
