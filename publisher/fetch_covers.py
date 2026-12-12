@@ -24,11 +24,14 @@ REQ, OUT, USED = ROOT / "covers" / "requests", ROOT / "covers" / "photos", ROOT 
 # 사람이 나오는 사진은 쓰지 않는다(초상권 · 맥퀸님 기준: 사람 없는 장면). 태그로 거른다.
 PEOPLE = {"kimono", "costume", "model", "portrait", "bride", "groom", "wedding", "geisha", "traveler", "traveller", "tourist",
           "child", "children", "kid", "lady", "female", "male", "couple", "family", "hands", "hand", "selfie", "adult", "young",
-          "boy", "girl", "men", "women", "human", "fashion", "dress", "backpacker", "hiker", "monk", "student"}
+          "boy", "girl", "men", "women", "human", "fashion", "dress", "backpacker", "hiker", "monk", "student",
+          "people", "person", "man", "woman", "pedestrian", "crowd", "walking"}
+# 종교 의식·경전 사진은 여행 표지로 쓰지 않는다 (건축물로서의 사원·성당은 괜찮음)
+RELIGION = {"quran", "koran", "bible", "ramadan", "pray", "prayer", "praying", "allah", "worship", "rosary"}
 
 
 def choose(hits: list[dict], used: set[int], place: list[str], exclude: list[str]) -> dict | None:
-    ban = set(BAN) | PEOPLE | {e.lower() for e in exclude}
+    ban = set(BAN) | PEOPLE | RELIGION | {e.lower() for e in exclude}
     ok = []
     for h in hits:
         # 무료만 (맥퀸님 2026-12-12, 반드시): Pixabay 자체 무료 콘텐츠만. 페이지가 pixabay.com이고 파일이 Pixabay CDN인 것.
@@ -58,7 +61,7 @@ def pexels_pick(q: str, key: str, used_px: set[int], place: list[str], exclude: 
     req = urllib.request.Request(url, headers={**UA, "Authorization": key})
     with urllib.request.urlopen(req, timeout=30) as r:
         photos = json.loads(r.read().decode()).get("photos", [])
-    ban = set(BAN) | PEOPLE | {e.lower() for e in exclude} | {"person", "people", "woman", "man", "tourist", "visitors", "walking", "standing", "sitting"}
+    ban = set(BAN) | PEOPLE | RELIGION | {e.lower() for e in exclude} | {"person", "people", "woman", "man", "tourist", "visitors", "walking", "standing", "sitting"}
     for ph in photos:
         page, alt = str(ph.get("url", "")), str(ph.get("alt", "")).lower()
         src = (ph.get("src") or {}).get("large2x") or (ph.get("src") or {}).get("original") or ""
@@ -94,11 +97,8 @@ def main() -> int:
                 pick = choose(pixabay_photos(q, key), used, r.get("place") or [], r.get("exclude") or [])
             except Exception as e:  # noqa: BLE001
                 print(f"{rid}: 검색 실패 {q}: {e}")
-            if not pick and r.get("place"):  # 장소 태그가 없으면 장소 조건 없이 한 번 더
-                try:
-                    pick = choose(pixabay_photos(q, key), used, [], r.get("exclude") or [])
-                except Exception:  # noqa: BLE001
-                    pass
+            # 장소 조건을 빼고 다시 찾지 않는다 (2026-12-12: 가나자와 글에 알프스, KL 글에 종교 사진이 걸림).
+            # 장소에 맞는 사진이 없으면 무드 배경을 쓴다.
             if pick:
                 q_used = q
                 break
