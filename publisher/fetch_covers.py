@@ -14,7 +14,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from make_reels import BAN, pixabay_photos, download  # noqa: E402
+from make_reels import BAN, UA, pixabay_photos, download  # noqa: E402
+import urllib.parse, urllib.request  # noqa: E402
 
 ROOT = Path(os.environ.get("MEDIA_REPO", "."))
 REQ, OUT, USED = ROOT / "covers" / "requests", ROOT / "covers" / "photos", ROOT / "covers" / "used.json"
@@ -51,6 +52,29 @@ def choose(hits: list[dict], used: set[int], place: list[str], exclude: list[str
     return ok[0][2] if ok else None
 
 
+def pexels_pick(q: str, key: str, used_px: set[int], place: list[str], exclude: list[str]) -> dict | None:
+    """Pixabay에서 못 찾으면 Pexels(무료 사진만 있는 곳 — 유료 결과 없음). 사람 나오는 사진은 설명(alt)으로 거른다."""
+    url = "https://api.pexels.com/v1/search?" + urllib.parse.urlencode({"query": q, "orientation": "portrait", "per_page": 40, "size": "large"})
+    req = urllib.request.Request(url, headers={**UA, "Authorization": key})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        photos = json.loads(r.read().decode()).get("photos", [])
+    ban = set(BAN) | PEOPLE | {e.lower() for e in exclude} | {"person", "people", "woman", "man", "tourist", "visitors", "walking", "standing", "sitting"}
+    for ph in photos:
+        page, alt = str(ph.get("url", "")), str(ph.get("alt", "")).lower()
+        src = (ph.get("src") or {}).get("large2x") or (ph.get("src") or {}).get("original") or ""
+        if not page.startswith("https://www.pexels.com/") or not src.startswith("https://images.pexels.com/") or ph.get("id") in used_px:
+            continue
+        words = set(alt.replace(",", " ").replace(".", " ").split())
+        if words & ban:
+            continue
+        if place and not any(p.lower() in alt or p.lower() in page.lower() for p in place):
+            continue
+        if min(ph.get("width", 0), ph.get("height", 0)) < 1080:
+            continue
+        return {"id": ph["id"], "pageURL": page, "largeImageURL": src, "user": ph.get("photographer"), "tags": ph.get("alt"), "source": "pexels"}
+    return None
+
+
 def main() -> int:
     key = os.environ.get("PIXABAY_API_KEY", "")
     if not key:
@@ -65,7 +89,7 @@ def main() -> int:
         if (OUT / f"{rid}.jpg").exists() or (OUT / f"{rid}.none.json").exists():
             continue
         pick, q_used = None, ""
-        for q in r.get("queries") or []:
+        for q in ([] if r.get("source") == "pexels" else (r.get("queries") or [])):  # source: "pexels"면 Pexels만 (시험용)
             try:
                 pick = choose(pixabay_photos(q, key), used, r.get("place") or [], r.get("exclude") or [])
             except Exception as e:  # noqa: BLE001
@@ -78,13 +102,26 @@ def main() -> int:
             if pick:
                 q_used = q
                 break
+        pkey = os.environ.get("PEXELS_API_KEY", "")
+        if not pick and pkey:  # Pixabay에 없으면 Pexels (둘 다 무료만)
+            used_px = {u for u in used if isinstance(u, str) and u.startswith("px")}
+            for q in r.get("queries") or []:
+                try:
+                    pick = pexels_pick(q, pkey, {int(u[2:]) for u in used_px}, r.get("place") or [], r.get("exclude") or [])
+                except Exception as e:  # noqa: BLE001
+                    print(f"{rid}: Pexels 실패 {q}: {e}")
+                if pick:
+                    q_used = q
+                    break
         if not pick:
             (OUT / f"{rid}.none.json").write_text(json.dumps({"id": rid, "reason": "맞는 사진 없음"}, ensure_ascii=False))
             print(f"{rid}: 맞는 사진 없음 → 무드 배경 그대로"); continue
         download(pick.get("largeImageURL") or pick.get("webformatURL"), OUT / f"{rid}.jpg")
-        (OUT / f"{rid}.json").write_text(json.dumps({"id": rid, "query": q_used, "pixabay_id": pick["id"], "page": pick.get("pageURL"),
+        src_name = pick.get("source", "pixabay")
+        (OUT / f"{rid}.json").write_text(json.dumps({"id": rid, "query": q_used, "source": src_name, "pixabay_id" if src_name == "pixabay" else "pexels_id": pick["id"], "page": pick.get("pageURL"),
                                                    "user": pick.get("user"), "tags": pick.get("tags")}, ensure_ascii=False, indent=1))
-        used_list = [pick["id"]] + used_list; used.add(pick["id"]); done += 1
+        uid = pick["id"] if src_name == "pixabay" else f"px{pick['id']}"
+        used_list = [uid] + used_list; used.add(uid); done += 1
         print(f"{rid}: {pick.get('pageURL')}")
     USED.write_text(json.dumps(used_list[:500]))
     print(f"받은 표지 사진 {done}장")

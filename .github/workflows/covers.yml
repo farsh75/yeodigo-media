@@ -21,9 +21,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q pillow
-      - name: 표지 사진 받기 (Pixabay 무료 실사)
+      - name: 표지 사진 받기 (Pixabay → 없으면 Pexels, 둘 다 무료만)
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: python publisher/fetch_covers.py
       - name: 결과 저장
         run: |
