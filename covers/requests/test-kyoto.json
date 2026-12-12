@@ -1,1 +1,1 @@
-{"id":"test-kyoto","queries":["Kyoto alley winter","Kyoto temple"],"place":["kyoto"]}
+{"id":"test-kyoto","queries":["Kyoto alley winter","Kyoto temple"],"place":["kyoto"],"retry":2}

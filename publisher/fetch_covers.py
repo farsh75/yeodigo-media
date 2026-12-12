@@ -1,7 +1,7 @@
 """인스타 표지 사진 자동 받기 (맥퀸님 2026-12-12: 표지가 계속 겹침, 매번 사진을 직접 넣을 수 없음).
 
 covers/requests/<글 id>.json = {"id", "queries": ["Kyoto alley winter", "Kyoto"], "place": ["kyoto"], "exclude": []}
-→ Pixabay 무료 실사 사진(세로 우선, 사람·차·브랜드 제외, pixabay.com 콘텐츠만) 1장을 받아
+→ Pixabay **무료 사진만**(pixabay.com 콘텐츠 · Pixabay CDN 파일. 유료 스톡·스폰서 결과는 절대 안 받음) 실사(세로 우선, 사람·차·브랜드 제외, pixabay.com 콘텐츠만) 1장을 받아
 covers/photos/<글 id>.jpg + <글 id>.json(출처: pixabay_id, page, user, tags, query)로 저장한다.
 이미 받은 글은 건너뛴다. 최근에 쓴 사진(covers/used.json)은 다시 쓰지 않는다.
 게시 동기화 작업이 이 사진으로 표지를 다시 만든다(맥퀸님이 직접 넣은 사진이 있으면 그게 우선).
@@ -20,11 +20,22 @@ ROOT = Path(os.environ.get("MEDIA_REPO", "."))
 REQ, OUT, USED = ROOT / "covers" / "requests", ROOT / "covers" / "photos", ROOT / "covers" / "used.json"
 
 
+# 사람이 나오는 사진은 쓰지 않는다(초상권 · 맥퀸님 기준: 사람 없는 장면). 태그로 거른다.
+PEOPLE = {"kimono", "costume", "model", "portrait", "bride", "groom", "wedding", "geisha", "traveler", "traveller", "tourist",
+          "child", "children", "kid", "lady", "female", "male", "couple", "family", "hands", "hand", "selfie", "adult", "young",
+          "boy", "girl", "men", "women", "human", "fashion", "dress", "backpacker", "hiker", "monk", "student"}
+
+
 def choose(hits: list[dict], used: set[int], place: list[str], exclude: list[str]) -> dict | None:
-    ban = set(BAN) | {e.lower() for e in exclude}
+    ban = set(BAN) | PEOPLE | {e.lower() for e in exclude}
     ok = []
     for h in hits:
-        if not str(h.get("pageURL", "")).startswith("https://pixabay.com/") or h.get("id") in used:
+        # 무료만 (맥퀸님 2026-12-12, 반드시): Pixabay 자체 무료 콘텐츠만. 페이지가 pixabay.com이고 파일이 Pixabay CDN인 것.
+        # 유료 스톡(iStock·Getty 등 스폰서 결과)·외부 링크는 절대 받지 않는다.
+        img = str(h.get("largeImageURL") or h.get("webformatURL") or "")
+        if not str(h.get("pageURL", "")).startswith("https://pixabay.com/") or not img.startswith("https://pixabay.com/get/") and not img.startswith("https://cdn.pixabay.com/"):
+            continue
+        if any(w in (str(h.get("pageURL", "")) + img).lower() for w in ("istock", "getty", "shutterstock", "sponsored", "adobe")) or h.get("id") in used:
             continue
         tags = {t.strip() for t in str(h.get("tags", "")).lower().split(",")}
         if tags & ban:
