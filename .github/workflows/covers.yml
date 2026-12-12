@@ -1,0 +1,33 @@
+name: covers
+on:
+  push:
+    branches: [main]
+    paths: ["covers/requests/**"]
+  workflow_dispatch:
+concurrency:
+  group: covers
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pillow
+      - name: 표지 사진 받기 (Pixabay 무료 실사)
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: python publisher/fetch_covers.py
+      - name: 결과 저장
+        run: |
+          git config user.name "yeodigo-covers"
+          git config user.email "actions@users.noreply.github.com"
+          git add covers
+          git diff --cached --quiet || (git commit -qm "cover photos" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done)

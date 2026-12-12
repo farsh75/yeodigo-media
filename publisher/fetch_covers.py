@@ -1,0 +1,84 @@
+"""인스타 표지 사진 자동 받기 (맥퀸님 2026-12-12: 표지가 계속 겹침, 매번 사진을 직접 넣을 수 없음).
+
+covers/requests/<글 id>.json = {"id", "queries": ["Kyoto alley winter", "Kyoto"], "place": ["kyoto"], "exclude": []}
+→ Pixabay 무료 실사 사진(세로 우선, 사람·차·브랜드 제외, pixabay.com 콘텐츠만) 1장을 받아
+covers/photos/<글 id>.jpg + <글 id>.json(출처: pixabay_id, page, user, tags, query)로 저장한다.
+이미 받은 글은 건너뛴다. 최근에 쓴 사진(covers/used.json)은 다시 쓰지 않는다.
+게시 동기화 작업이 이 사진으로 표지를 다시 만든다(맥퀸님이 직접 넣은 사진이 있으면 그게 우선).
+"""
+from __future__ import annotations
+
+import json
+import os
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from make_reels import BAN, pixabay_photos, download  # noqa: E402
+
+ROOT = Path(os.environ.get("MEDIA_REPO", "."))
+REQ, OUT, USED = ROOT / "covers" / "requests", ROOT / "covers" / "photos", ROOT / "covers" / "used.json"
+
+
+def choose(hits: list[dict], used: set[int], place: list[str], exclude: list[str]) -> dict | None:
+    ban = set(BAN) | {e.lower() for e in exclude}
+    ok = []
+    for h in hits:
+        if not str(h.get("pageURL", "")).startswith("https://pixabay.com/") or h.get("id") in used:
+            continue
+        tags = {t.strip() for t in str(h.get("tags", "")).lower().split(",")}
+        if tags & ban:
+            continue
+        if place and not any(p.lower() in str(h.get("tags", "")).lower() for p in place):
+            continue
+        w, hgt = h.get("imageWidth", 0), h.get("imageHeight", 0)
+        if min(w, hgt) < 1080:
+            continue
+        portrait = hgt >= w * 1.05
+        ok.append((portrait, h.get("likes", 0) + h.get("downloads", 0) / 50, h))
+    ok.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    return ok[0][2] if ok else None
+
+
+def main() -> int:
+    key = os.environ.get("PIXABAY_API_KEY", "")
+    if not key:
+        print("PIXABAY_API_KEY 없음"); return 1
+    OUT.mkdir(parents=True, exist_ok=True)
+    used_list = json.loads(USED.read_text()) if USED.exists() else []
+    used = set(used_list)
+    done = 0
+    for f in sorted(REQ.glob("*.json")):
+        r = json.loads(f.read_text(encoding="utf-8"))
+        rid = r.get("id") or f.stem
+        if (OUT / f"{rid}.jpg").exists() or (OUT / f"{rid}.none.json").exists():
+            continue
+        pick, q_used = None, ""
+        for q in r.get("queries") or []:
+            try:
+                pick = choose(pixabay_photos(q, key), used, r.get("place") or [], r.get("exclude") or [])
+            except Exception as e:  # noqa: BLE001
+                print(f"{rid}: 검색 실패 {q}: {e}")
+            if not pick and r.get("place"):  # 장소 태그가 없으면 장소 조건 없이 한 번 더
+                try:
+                    pick = choose(pixabay_photos(q, key), used, [], r.get("exclude") or [])
+                except Exception:  # noqa: BLE001
+                    pass
+            if pick:
+                q_used = q
+                break
+        if not pick:
+            (OUT / f"{rid}.none.json").write_text(json.dumps({"id": rid, "reason": "맞는 사진 없음"}, ensure_ascii=False))
+            print(f"{rid}: 맞는 사진 없음 → 무드 배경 그대로"); continue
+        download(pick.get("largeImageURL") or pick.get("webformatURL"), OUT / f"{rid}.jpg")
+        (OUT / f"{rid}.json").write_text(json.dumps({"id": rid, "query": q_used, "pixabay_id": pick["id"], "page": pick.get("pageURL"),
+                                                   "user": pick.get("user"), "tags": pick.get("tags")}, ensure_ascii=False, indent=1))
+        used_list = [pick["id"]] + used_list; used.add(pick["id"]); done += 1
+        print(f"{rid}: {pick.get('pageURL')}")
+    USED.write_text(json.dumps(used_list[:500]))
+    print(f"받은 표지 사진 {done}장")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
