@@ -13,9 +13,13 @@ queue/<id>.json 중 발행 시각이 지난 글을 스레드·인스타에 올�
   MIN_GAP_MINUTES (기본 60)              같은 채널에 연달아 올릴 때 최소 간격(분). 밀린 글이 쌓여 있어도 한 채널에
                                          한 번에 몰아 올리지 않고 이 간격을 두고 하나씩 (맥퀸님 2026-11-15)
   ONLY_ID                                이 id 하나만 (시험 게시용)
+  IG_MIN_GAP_MINUTES (기본 300)          인스타만 따로 쓰는 최소 간격. 11월 행동 차단(2207051) 뒤라 천천히 (맥퀸님 2026-12-12)
+  IG_MAX_PER_DAY (기본 2)                인스타 하루(한국 시간) 최대 게시 수. 정규 1 + 밀린 글 1
+  VIDEO_BASE_URL                         스레드 영상 공개 주소 앞부분. 비면 jsDelivr(현재 커밋)로 만든다 — raw는 영상 형식을 안 알려 줌
 
 queue/<id>.json 형식 (yeodigo_content export-queue가 만든다)
   {id, channel: threads|instagram, slot: ISO8601, approved_at, text, replies: [..], caption, images: ["images/<id>/01.jpg", ...]}
+  영상 글은 images 대신 video: "reels/out/<릴스 id>.mp4" (인스타 = 릴스, 스레드 = 영상 글). lane: "backlog"는 밀린 글 표시
 results/<id>.json
   {id, status: published|failed, at, media_id, permalink, error, reply_ids}
 """
@@ -73,8 +77,29 @@ def media_url(path: str) -> str:
     return f"{base}/{path.lstrip('/')}"
 
 
+def video_url(path: str) -> str:
+    """스레드가 가져갈 영상 주소. raw.githubusercontent는 형식을 octet-stream으로 줘서, 기본은 jsDelivr(지금 커밋 고정)."""
+    base = os.environ.get("VIDEO_BASE_URL", "").rstrip("/")
+    if not base:
+        import subprocess
+        sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+        repo = os.environ.get("GITHUB_REPOSITORY", "farsh75/yeodigo-media")
+        base = f"https://cdn.jsdelivr.net/gh/{repo}@{sha or 'main'}"
+    return f"{base}/{path.lstrip('/')}"
+
+
+def _upload_bytes(url: str, token: str, data: bytes, opener=urllib.request.urlopen) -> dict:
+    r = urllib.request.Request(url, data=data, method="POST", headers={
+        "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(data))})
+    try:
+        with opener(r, timeout=300) as resp:
+            return json.loads(resp.read().decode() or "{}")
+    except urllib.error.HTTPError as e:
+        raise PublishError(f"HTTP {e.code} 영상 올리기: {e.read().decode(errors='replace')[:300]}") from None
+
+
 # ---------------- 스레드 ----------------
-def _th_wait(api: Api, ver: str, cid: str, token: str, tries: int = 20) -> None:
+def _th_wait(api: Api, ver: str, cid: str, token: str, tries: int = 20) -> None:  # 영상은 tries를 늘려 부른다
     for _ in range(tries):
         st = api.call("GET", f"{TH_HOST}/{ver}/{cid}", {"fields": "status,error_message", "access_token": token})
         s = st.get("status")
@@ -91,12 +116,24 @@ def publish_threads(post: dict, api: Api) -> dict:
     ver = os.environ.get("THREADS_GRAPH_VERSION", "v1.0")
     p = {"text": post["text"], "access_token": token}
     imgs = post.get("images") or []
-    if imgs:
+    if post.get("video"):
+        p.update(media_type="VIDEO", video_url=video_url(post["video"]))
+    elif imgs:
         p.update(media_type="IMAGE", image_url=media_url(imgs[0]))
     else:
         p.update(media_type="TEXT")
+    if len(p["text"]) > 500:
+        raise PublishError(f"스레드 글이 500자를 넘음({len(p['text'])}자)")
     cid = api.call("POST", f"{TH_HOST}/{ver}/{uid}/threads", p)["id"]
-    _th_wait(api, ver, cid, token)
+    try:
+        _th_wait(api, ver, cid, token, tries=100 if post.get("video") else 20)
+    except PublishError:
+        if not post.get("video"):
+            raise
+        # jsDelivr 주소가 안 되면 raw 주소로 한 번 더
+        p["video_url"] = media_url(post["video"])
+        cid = api.call("POST", f"{TH_HOST}/{ver}/{uid}/threads", p)["id"]
+        _th_wait(api, ver, cid, token, tries=100)
     mid = api.call("POST", f"{TH_HOST}/{ver}/{uid}/threads_publish", {"creation_id": cid, "access_token": token})["id"]
     reply_ids, parent = [], mid
     for txt in post.get("replies") or []:
@@ -128,6 +165,8 @@ def publish_instagram(post: dict, api: Api) -> dict:
     token, uid = os.environ["IG_ACCESS_TOKEN"], os.environ["IG_USER_ID"]
     ver = os.environ.get("IG_GRAPH_VERSION", "v23.0")
     imgs = post.get("images") or []
+    if post.get("video"):
+        return _publish_reel(post, api, token, uid, ver)
     if not imgs:
         raise PublishError("인스타 글에 이미지가 없음")
     if len(imgs) > 10:
@@ -150,6 +189,27 @@ def publish_instagram(post: dict, api: Api) -> dict:
         mid = api.call("POST", f"{IG_HOST}/{ver}/{uid}/media_publish", {"creation_id": cid, "access_token": token})["id"]
     except PublishError:
         # 행동 차단(403, subcode 2207051) 상태에선 403이 와도 실제로 올라가는 경우가 있음 → 방금 올라간 글이 있으면 성공으로 봄
+        mid = _ig_just_posted(api, ver, uid, token)
+        if not mid:
+            raise
+    link = api.call("GET", f"{IG_HOST}/{ver}/{mid}", {"fields": "permalink", "access_token": token}).get("permalink", "")
+    return {"media_id": mid, "permalink": link}
+
+
+def _publish_reel(post: dict, api: Api, token: str, uid: str, ver: str) -> dict:
+    """릴스: 영상 파일을 메타 서버에 직접 올린다(재개 업로드). 공개 주소가 필요 없어 형식 문제가 없음."""
+    path = ROOT / post["video"]
+    if not path.exists():
+        raise PublishError(f"영상 파일이 없음: {post['video']}")
+    c = api.call("POST", f"{IG_HOST}/{ver}/{uid}/media", {"media_type": "REELS", "upload_type": "resumable",
+                 "caption": post.get("caption", ""), "share_to_feed": "true", "access_token": token})
+    cid = c["id"]
+    up = getattr(api, "upload", _upload_bytes)
+    up(c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{ver}/{cid}", token, path.read_bytes())
+    _ig_wait(api, ver, cid, token, tries=75)
+    try:
+        mid = api.call("POST", f"{IG_HOST}/{ver}/{uid}/media_publish", {"creation_id": cid, "access_token": token})["id"]
+    except PublishError:
         mid = _ig_just_posted(api, ver, uid, token)
         if not mid:
             raise
@@ -225,8 +285,27 @@ def last_posted() -> dict[str, datetime]:
     return last
 
 
-def gap_minutes() -> int:
+def gap_minutes(ch: str = "") -> int:
+    if ch == "instagram":
+        return int(os.environ.get("IG_MIN_GAP_MINUTES", "300"))
     return int(os.environ.get("MIN_GAP_MINUTES", "60"))
+
+
+def _kst_day(t: datetime) -> str:
+    from datetime import timedelta
+    return (t.astimezone(timezone.utc) + timedelta(hours=9)).strftime("%Y-%m-%d")
+
+
+def posted_today(ch: str, now: datetime) -> int:
+    n = 0
+    for f in RESULTS.glob("*.json"):
+        try:
+            r = json.loads(f.read_text(encoding="utf-8"))
+            if r.get("channel") == ch and r.get("status") == "published" and _kst_day(datetime.fromisoformat(r["at"])) == _kst_day(now):
+                n += 1
+        except (ValueError, KeyError, OSError):
+            continue
+    return n
 
 
 def run(now: datetime | None = None, api: Api | None = None) -> list[dict]:
@@ -235,21 +314,22 @@ def run(now: datetime | None = None, api: Api | None = None) -> list[dict]:
     api = api or Api()
     live = is_live()
     limit = int(os.environ.get("MAX_PER_RUN", "3"))
-    gap = timedelta(minutes=gap_minutes())
     RESULTS.mkdir(parents=True, exist_ok=True)
     last = last_posted()
     only = bool(os.environ.get("ONLY_ID", "").strip())
     picked, used = [], set(paused_channels())
     for post in due_posts(now):  # 채널마다 한 번에 1건, 그 채널 마지막 글에서 간격이 지난 경우만
         ch = post["channel"]
-        if not only and (ch in used or (ch in last and now - last[ch] < gap)):
+        if not only and (ch in used or (ch in last and now - last[ch] < timedelta(minutes=gap_minutes(ch)))):
             continue
+        if not only and ch == "instagram" and posted_today(ch, now) >= int(os.environ.get("IG_MAX_PER_DAY", "2")):
+            continue  # 인스타 하루 상한 (한국 시간 기준)
         picked.append(post)
         used.add(ch)
     done = []
     for post in picked[:limit]:
         if not live:
-            print(f"[드라이런] {post['id']} ({post['channel']}, {post['slot']}) 이미지 {len(post.get('images') or [])}장")
+            print(f"[드라이런] {post['id']} ({post['channel']}, {post['slot']}) " + (f"영상 {post['video']}" if post.get("video") else f"이미지 {len(post.get('images') or [])}장"))
             continue
         res = {"id": post["id"], "channel": post["channel"], "at": now.isoformat()}
         try:
@@ -295,7 +375,7 @@ def pending_slots() -> list[datetime]:
 def nxt_gap(now: datetime) -> datetime:
     """간격 때문에 미룬 글을 다시 볼 시각: 가장 이른 채널의 '마지막 게시 + 간격'."""
     from datetime import timedelta
-    ts = [t + timedelta(minutes=gap_minutes()) for t in last_posted().values()]
+    ts = [t + timedelta(minutes=gap_minutes(ch)) for ch, t in last_posted().items()]
     return min([t for t in ts if t > now] or [now])
 
 
