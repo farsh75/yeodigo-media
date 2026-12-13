@@ -1,1 +1,1 @@
-{"id": "2026-12-07-c-blog-2", "queries": ["Tumon Bay Guam", "Guam beach", "Guam"], "place": ["guam"], "exclude": [], "for": "blog_cover"}
+{"id": "2026-12-07-c-blog-2", "queries": ["Guam", "Guam beach", "Tumon", "Guam sunset"], "place": ["guam", "tumon"], "exclude": [], "for": "blog_cover", "candidates": true}

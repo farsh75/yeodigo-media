@@ -1,1 +1,1 @@
-{"id": "2026-11-29-c-blog-1", "queries": ["Tokyo bay hotel", "Sapporo city winter", "Tokyo hotel"], "place": ["tokyo", "sapporo", "japan"], "exclude": [], "for": "blog_cover"}
+{"id": "2026-11-29-c-blog-1", "queries": ["hotel room", "hotel bedroom", "hotel corridor", "hotel twin beds"], "place": [], "exclude": [], "for": "blog_cover", "candidates": true}

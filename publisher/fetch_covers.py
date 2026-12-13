@@ -14,7 +14,9 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from make_reels import BAN, UA, pixabay_photos, download  # noqa: E402
+from make_reels import BAN, UA, pixabay_photos, download, photo_by_id, _font  # noqa: E402
+from PIL import Image, ImageDraw  # noqa: E402
+import io  # noqa: E402
 import urllib.parse, urllib.request  # noqa: E402
 
 ROOT = Path(os.environ.get("MEDIA_REPO", "."))
@@ -31,6 +33,11 @@ RELIGION = {"quran", "koran", "bible", "ramadan", "pray", "prayer", "praying", "
 
 
 def choose(hits: list[dict], used: set[int], place: list[str], exclude: list[str]) -> dict | None:
+    ok = choose_all(hits, used, place, exclude)
+    return ok[0] if ok else None
+
+
+def choose_all(hits: list[dict], used: set[int], place: list[str], exclude: list[str]) -> list[dict]:
     ban = set(BAN) | PEOPLE | RELIGION | {e.lower() for e in exclude}
     ok = []
     for h in hits:
@@ -52,7 +59,7 @@ def choose(hits: list[dict], used: set[int], place: list[str], exclude: list[str
         portrait = hgt >= w * 1.05
         ok.append((portrait, h.get("likes", 0) + h.get("downloads", 0) / 50, h))
     ok.sort(key=lambda x: (x[0], x[1]), reverse=True)
-    return ok[0][2] if ok else None
+    return [x[2] for x in ok]
 
 
 def pexels_pick(q: str, key: str, used_px: set[int], place: list[str], exclude: list[str]) -> dict | None:
@@ -78,6 +85,26 @@ def pexels_pick(q: str, key: str, used_px: set[int], place: list[str], exclude: 
     return None
 
 
+def make_sheet(cands: list, out: Path) -> None:
+    out.parent.mkdir(parents=True, exist_ok=True)
+    tw, pad, lab, cols = 300, 10, 48, 6
+    rows = max(1, (len(cands) + cols - 1) // cols)
+    img = Image.new("RGB", (pad + cols * (tw + pad), pad + rows * (tw + lab + pad)), (24, 26, 30))
+    d = ImageDraw.Draw(img); f, fs = _font("Bold", 20), _font("SemiBold", 15)
+    for i, (q, h) in enumerate(cands):
+        x, y = pad + (i % cols) * (tw + pad), pad + (i // cols) * (tw + lab + pad)
+        try:
+            with urllib.request.urlopen(urllib.request.Request(h.get("webformatURL") or h.get("previewURL"), headers=UA), timeout=30) as resp:
+                im = Image.open(io.BytesIO(resp.read())).convert("RGB")
+            s_ = min(im.size); im = im.crop(((im.width - s_) // 2, (im.height - s_) // 2, (im.width + s_) // 2, (im.height + s_) // 2)).resize((tw, tw))
+            img.paste(im, (x, y))
+        except Exception:
+            d.rectangle((x, y, x + tw, y + tw), fill=(60, 60, 60))
+        d.text((x, y + tw + 4), f"id {h['id']} · {h.get('imageWidth')}x{h.get('imageHeight')}", font=f, fill=(46, 204, 170))
+        d.text((x, y + tw + 27), f"{q} · {str(h.get('tags', ''))[:28]}", font=fs, fill=(170, 170, 170))
+    img.save(out, quality=82)
+
+
 def main() -> int:
     key = os.environ.get("PIXABAY_API_KEY", "")
     if not key:
@@ -92,7 +119,22 @@ def main() -> int:
         if (OUT / f"{rid}.jpg").exists() or (OUT / f"{rid}.none.json").exists():
             continue
         pick, q_used = None, ""
-        for q in ([] if r.get("source") == "pexels" else (r.get("queries") or [])):  # source: "pexels"면 Pexels만 (시험용)
+        if r.get("candidates"):  # 후보 사진표만 만든다 → Claude/맥퀸님이 보고 pixabay_id로 고름
+            sheet = ROOT / "covers" / "candidates" / f"{rid}.jpg"
+            if sheet.exists():
+                continue
+            cands, seen = [], set()
+            for q in r.get("queries") or []:
+                try:
+                    for h in choose_all(pixabay_photos(q, key), used, r.get("place") or [], r.get("exclude") or [])[:6]:
+                        if h["id"] not in seen:
+                            seen.add(h["id"]); cands.append((q, h))
+                except Exception as e:  # noqa: BLE001
+                    print(f"{rid}: 검색 실패 {q}: {e}")
+            make_sheet(cands, sheet); print(f"{rid}: 후보 {len(cands)}장 → {sheet}"); continue
+        if r.get("pixabay_id"):
+            pick = photo_by_id(int(r["pixabay_id"]), key); q_used = f"id {r['pixabay_id']}"
+        for q in ([] if (pick or r.get("source") == "pexels") else (r.get("queries") or [])):  # source: "pexels"면 Pexels만 (시험용)
             try:
                 pick = choose(pixabay_photos(q, key), used, r.get("place") or [], r.get("exclude") or [])
             except Exception as e:  # noqa: BLE001
