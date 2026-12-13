@@ -1,1 +1,1 @@
-{"id": "2026-11-27-a-blog-1", "queries": ["Madrid", "Rome", "Madrid city", "Rome Colosseum", "Rome street"], "place": ["madrid", "rome"], "exclude": [], "for": "blog_cover", "candidates": true}
+{"id": "2026-11-27-a-blog-1", "queries": ["Madrid", "Rome", "Madrid city", "Rome Colosseum", "Rome street"], "place": ["madrid", "rome"], "exclude": [], "for": "blog_cover", "pixabay_id": 4529605}
