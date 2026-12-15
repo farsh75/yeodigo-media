@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-09-c-blog-1",
+ "queries": [
+  "Lake Ashi Mount Fuji",
+  "Hakone onsen",
+  "Hakone Japan"
+ ],
+ "place": [
+  "hakone",
+  "ashi",
+  "fuji"
+ ],
+ "exclude": [],
+ "for": "blog_cover"
+}

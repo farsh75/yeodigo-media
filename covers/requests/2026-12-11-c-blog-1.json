@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-11-c-blog-1",
+ "queries": [
+  "Rome street evening",
+  "Pantheon Rome",
+  "Rome Italy"
+ ],
+ "place": [
+  "rome",
+  "roma",
+  "pantheon"
+ ],
+ "exclude": [],
+ "for": "blog_cover"
+}

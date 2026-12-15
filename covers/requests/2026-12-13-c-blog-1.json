@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-13-c-blog-1",
+ "queries": [
+  "Marrakech riad courtyard",
+  "Marrakech medina",
+  "Marrakech"
+ ],
+ "place": [
+  "marrakech",
+  "marrakesh",
+  "morocco"
+ ],
+ "exclude": [],
+ "for": "blog_cover"
+}

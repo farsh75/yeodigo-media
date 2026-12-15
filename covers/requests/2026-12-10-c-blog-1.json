@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-10-c-blog-1",
+ "queries": [
+  "Manhattan street winter",
+  "New York city winter evening",
+  "Manhattan skyline"
+ ],
+ "place": [
+  "manhattan",
+  "new york",
+  "nyc"
+ ],
+ "exclude": [],
+ "for": "blog_cover"
+}
