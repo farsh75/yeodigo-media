@@ -1,15 +1,17 @@
 {
  "id": "2026-12-11-c-blog-1",
  "queries": [
-  "Rome street evening",
   "Pantheon Rome",
-  "Rome Italy"
+  "Trastevere Rome",
+  "Rome street"
  ],
  "place": [
   "rome",
   "roma",
-  "pantheon"
+  "pantheon",
+  "trastevere"
  ],
  "exclude": [],
- "for": "blog_cover"
+ "for": "blog_cover",
+ "candidates": true
 }
