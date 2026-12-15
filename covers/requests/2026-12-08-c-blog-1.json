@@ -1,0 +1,12 @@
+{
+ "id": "2026-12-08-c-blog-1",
+ "queries": [
+  "hotel reception desk bell",
+  "hotel reception",
+  "hotel room key",
+  "hotel bill payment"
+ ],
+ "place": [],
+ "exclude": [],
+ "for": "blog_cover"
+}
