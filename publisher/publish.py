@@ -118,12 +118,22 @@ def publish_threads(post: dict, api: Api) -> dict:
     imgs = post.get("images") or []
     if post.get("video"):
         p.update(media_type="VIDEO", video_url=video_url(post["video"]))
+    elif len(imgs) > 1:  # 사진 표지 + 요약 카드 (맥퀸님 2026-12-16) → 캐러셀
+        p.update(media_type="CAROUSEL")
     elif imgs:
         p.update(media_type="IMAGE", image_url=media_url(imgs[0]))
     else:
         p.update(media_type="TEXT")
     if len(p["text"]) > 500:
         raise PublishError(f"스레드 글이 500자를 넘음({len(p['text'])}자)")
+    if p["media_type"] == "CAROUSEL":
+        kids = []
+        for im in imgs[:20]:
+            k = api.call("POST", f"{TH_HOST}/{ver}/{uid}/threads",
+                         {"media_type": "IMAGE", "image_url": media_url(im), "is_carousel_item": "true", "access_token": token})["id"]
+            _th_wait(api, ver, k, token)
+            kids.append(k)
+        p["children"] = ",".join(kids)
     cid = api.call("POST", f"{TH_HOST}/{ver}/{uid}/threads", p)["id"]
     try:
         _th_wait(api, ver, cid, token, tries=100 if post.get("video") else 20)
