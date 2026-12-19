@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-21-c-blog-1",
+ "queries": [
+  "Lake Kawaguchi Mount Fuji",
+  "Mount Fuji winter lake",
+  "Fuji Japan inn view"
+ ],
+ "place": [
+  "fuji",
+  "japan",
+  "kawaguchiko"
+ ],
+ "exclude": [],
+ "for": "blog_cover"
+}
