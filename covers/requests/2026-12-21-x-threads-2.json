@@ -1,12 +1,14 @@
 {
  "id": "2026-12-21-x-threads-2",
  "queries": [
-  "udon noodles Japan",
-  "Takamatsu Kagawa"
+  "udon noodles",
+  "Kagawa Japan",
+  "Takamatsu"
  ],
  "place": [
   "japan",
   "takamatsu",
   "kagawa"
- ]
+ ],
+ "candidates": true
 }
