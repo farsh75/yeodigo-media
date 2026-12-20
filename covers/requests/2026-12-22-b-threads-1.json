@@ -1,13 +1,14 @@
 {
  "id": "2026-12-22-b-threads-1",
  "queries": [
-  "Zao snow monsters",
-  "Zao Onsen Yamagata",
-  "snow trees Japan"
+  "Zao snow monster ice trees",
+  "juhyo Yamagata snow",
+  "snow covered trees mountain Japan winter"
  ],
  "place": [
   "zao",
   "yamagata",
   "japan"
- ]
+ ],
+ "candidates": true
 }
