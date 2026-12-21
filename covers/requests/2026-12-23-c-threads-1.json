@@ -8,5 +8,6 @@
  "place": [
   "shanghai",
   "disney"
- ]
+ ],
+ "candidates": true
 }
