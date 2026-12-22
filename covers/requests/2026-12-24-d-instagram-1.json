@@ -9,5 +9,9 @@
   "drift ice",
   "sea ice",
   "hokkaido"
+ ],
+ "candidates": true,
+ "exclude": [
+  8738135
  ]
 }
