@@ -1,15 +1,12 @@
 {
  "id": "2026-12-24-d-instagram-1",
  "queries": [
-  "Abashiri drift ice",
-  "drift ice Hokkaido",
-  "Okhotsk sea ice"
+  "sea ice floes winter",
+  "frozen sea ice sunrise",
+  "Hokkaido winter sea",
+  "ice floe ocean"
  ],
- "place": [
-  "drift ice",
-  "sea ice",
-  "hokkaido"
- ],
+ "place": [],
  "candidates": true,
  "exclude": [
   8738135
