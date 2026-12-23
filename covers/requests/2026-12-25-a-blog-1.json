@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-25-a-blog-1",
+ "queries": [
+  "Japan shopping street",
+  "Japan department store",
+  "Tokyo Ginza shopping"
+ ],
+ "place": [
+  "japan",
+  "tokyo"
+ ],
+ "exclude": [],
+ "for": "blog_cover"
+}
