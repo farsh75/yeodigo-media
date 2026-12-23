@@ -1,12 +1,10 @@
 {
  "id": "2026-12-25-b-threads-1",
  "queries": [
-  "Japan convenience store",
-  "Japanese bento lunch box",
-  "Japan konbini night street"
+  "Japan convenience store"
  ],
  "place": [
   "japan"
  ],
- "candidates": true
+ "pixabay_id": 3790322
 }
