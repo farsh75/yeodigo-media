@@ -1,10 +1,13 @@
 {
  "queries": [
-  "nagasaki lantern festival",
-  "Nagasaki lantern"
+  "Nagasaki Lantern Festival",
+  "Nagasaki Chinese lanterns",
+  "Chinese New Year lanterns Nagasaki"
  ],
  "place": [
   "nagasaki"
  ],
- "id": "2026-12-28-d-threads-1"
+ "id": "2026-12-28-d-threads-1",
+ "candidates": true,
+ "exclude": []
 }

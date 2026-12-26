@@ -1,12 +1,15 @@
 {
  "queries": [
-  "shuri castle okinawa",
-  "Okinawa Shuri"
+  "Shuri Castle Okinawa",
+  "Okinawa red castle Naha",
+  "Ryukyu castle"
  ],
  "place": [
   "okinawa",
   "naha",
   "shuri"
  ],
- "id": "2026-12-28-d-instagram-1"
+ "id": "2026-12-28-d-instagram-1",
+ "candidates": true,
+ "exclude": []
 }
