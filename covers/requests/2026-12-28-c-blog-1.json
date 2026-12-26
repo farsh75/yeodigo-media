@@ -1,0 +1,14 @@
+{
+ "queries": [
+  "Naha Okinawa city",
+  "Okinawa Naha evening",
+  "Okinawa street"
+ ],
+ "place": [
+  "naha",
+  "okinawa"
+ ],
+ "exclude": [],
+ "for": "blog_cover",
+ "id": "2026-12-28-c-blog-1"
+}
