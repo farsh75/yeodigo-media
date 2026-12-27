@@ -23,7 +23,8 @@
    "kicker": "마라케시 처음 가는 분",
    "query": "marrakech medina street",
    "sub": "숙소 지역으로 갈림",
-   "text": "광장까지 ==0.3km==냐\n8km냐"
+   "text": "광장까지 ==0.3km==냐\n8km냐",
+   "pixabay_id": 137528
   },
   {
    "fallback": [
@@ -41,7 +42,8 @@
    ],
    "query": "marrakech night",
    "sub": "리야드 방 난방부터 확인",
-   "text": "12월 밤은\n==4~12°C=="
+   "text": "12월 밤은\n==4~12°C==",
+   "pixabay_id": 128300
   },
   {
    "fallback": [
@@ -54,31 +56,32 @@
   },
   {
    "fallback": [
-    "morocco palm",
-    "marrakech garden"
+    "palm trees",
+    "morocco palm"
    ],
-   "query": "marrakech palm trees",
+   "query": "date palm trees oasis",
    "sub": "시내는 매번 차로 17분",
    "text": "빌라에서 쉬려면\n팔메라이 ==8km=="
   },
   {
    "fallback": [
     "marrakech minaret",
-    "marrakech skyline"
+    "mosque minaret"
    ],
-   "query": "koutoubia mosque",
+   "query": "morocco minaret mosque",
    "sub": "숙소마다 다름 · 12세 미만 면제",
    "text": "숙박세 1인 1박\n최대 ==49.5디르함=="
   },
   {
    "fallback": [
-    "marrakech skyline sunset",
-    "morocco landscape"
+    "moroccan architecture",
+    "marrakech"
    ],
-   "query": "atlas mountains morocco",
+   "query": "morocco riad courtyard",
    "sub": "여디고 · 여행 어디로 갈까?",
    "text": "저장해 두고\n예약할 때 꺼내 보기"
   }
  ],
- "title": "마라케시 숙소, 리야드 vs 호텔 4지역"
+ "title": "마라케시 숙소, 리야드 vs 호텔 4지역",
+ "rev": 2
 }
