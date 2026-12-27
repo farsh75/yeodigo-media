@@ -1,0 +1,84 @@
+{
+ "exclude": [
+  "fes",
+  "casablanca",
+  "chefchaouen",
+  "tunisia",
+  "egypt",
+  "dubai",
+  "istanbul"
+ ],
+ "from_item": "2026-12-13-c-instagram-1",
+ "id": "2026-12-13-marrakech-stay-areas",
+ "place": [
+  "marrakech",
+  "morocco"
+ ],
+ "scenes": [
+  {
+   "fallback": [
+    "marrakech souk",
+    "marrakech"
+   ],
+   "kicker": "마라케시 처음 가는 분",
+   "query": "marrakech medina street",
+   "sub": "숙소 지역으로 갈림",
+   "text": "광장까지 ==0.3km==냐\n8km냐"
+  },
+  {
+   "fallback": [
+    "marrakech square",
+    "marrakech night market"
+   ],
+   "query": "jemaa el fna",
+   "sub": "골목 안 · 문 앞까지 차 X인 곳 많음",
+   "text": "걸어서 수크는\n메디나 리야드"
+  },
+  {
+   "fallback": [
+    "marrakech evening",
+    "morocco city night"
+   ],
+   "query": "marrakech night",
+   "sub": "리야드 방 난방부터 확인",
+   "text": "12월 밤은\n==4~12°C=="
+  },
+  {
+   "fallback": [
+    "marrakech street",
+    "morocco city"
+   ],
+   "query": "marrakech city",
+   "sub": "광장까지 2.3~3.4km",
+   "text": "큰 호텔은\n겔리즈 · 이베르나주"
+  },
+  {
+   "fallback": [
+    "morocco palm",
+    "marrakech garden"
+   ],
+   "query": "marrakech palm trees",
+   "sub": "시내는 매번 차로 17분",
+   "text": "빌라에서 쉬려면\n팔메라이 ==8km=="
+  },
+  {
+   "fallback": [
+    "marrakech minaret",
+    "marrakech skyline"
+   ],
+   "query": "koutoubia mosque",
+   "sub": "숙소마다 다름 · 12세 미만 면제",
+   "text": "숙박세 1인 1박\n최대 ==49.5디르함=="
+  },
+  {
+   "fallback": [
+    "marrakech skyline sunset",
+    "morocco landscape"
+   ],
+   "query": "atlas mountains morocco",
+   "sub": "여디고 · 여행 어디로 갈까?",
+   "text": "저장해 두고\n예약할 때 꺼내 보기"
+  }
+ ],
+ "title": "마라케시 숙소, 리야드 vs 호텔 4지역"
+}

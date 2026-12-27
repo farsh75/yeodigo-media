@@ -1,0 +1,85 @@
+{
+ "exclude": [
+  "beijing",
+  "hong kong",
+  "hongkong",
+  "guangzhou",
+  "shenzhen",
+  "taipei",
+  "tokyo",
+  "singapore"
+ ],
+ "from_item": "2026-12-14-d-instagram-1",
+ "id": "2026-12-14-shanghai-bund-lights",
+ "place": [
+  "shanghai",
+  "bund"
+ ],
+ "scenes": [
+  {
+   "fallback": [
+    "shanghai night",
+    "shanghai skyline"
+   ],
+   "kicker": "야경 찾아다니는 분",
+   "query": "shanghai bund night",
+   "sub": "11월 7일부터 평소 18:00~22:00",
+   "text": "와이탄 불,\n밤 ==22시==면 꺼짐"
+  },
+  {
+   "fallback": [
+    "shanghai river evening",
+    "shanghai"
+   ],
+   "query": "shanghai bund evening",
+   "sub": "8월엔 19시 점등(보도)",
+   "text": "켜지는 건\n==18시== 정각"
+  },
+  {
+   "fallback": [
+    "shanghai buildings night",
+    "shanghai"
+   ],
+   "query": "shanghai bund lights",
+   "sub": "강변 옛 건물이 한꺼번에 켜짐",
+   "text": "3만 개 조명이\n==10초==면 다 켜짐"
+  },
+  {
+   "fallback": [
+    "shanghai riverside",
+    "shanghai"
+   ],
+   "query": "shanghai huangpu river",
+   "sub": "8월 19일 저녁 7시 강변 인파(보도)",
+   "text": "켜지는 순간\n==3.4만 명=="
+  },
+  {
+   "fallback": [
+    "shanghai skyline night",
+    "shanghai"
+   ],
+   "query": "shanghai lujiazui night",
+   "sub": "올해 연말 시간은 공지 확인",
+   "text": "작년 12월 31일엔\n==0시 15분==까지"
+  },
+  {
+   "fallback": [
+    "shanghai night city",
+    "shanghai"
+   ],
+   "query": "shanghai bund skyline",
+   "sub": "여디고 판정 · 점등 10초를 보려면",
+   "text": "시기만 맞추면:\n==17:50== 강변 도착"
+  },
+  {
+   "fallback": [
+    "shanghai city",
+    "shanghai"
+   ],
+   "query": "shanghai skyline",
+   "sub": "✔ 정무 계정 공지 확인 · 12/13 · 여디고",
+   "text": "저장해 두고\n예약할 때 꺼내 보기"
+  }
+ ],
+ "title": "상하이 와이탄 조명, 18시 켜지고 22시 꺼짐"
+}
