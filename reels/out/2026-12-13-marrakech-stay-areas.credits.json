@@ -5,10 +5,10 @@
   {
    "scene": 1,
    "query": "marrakech medina street",
-   "pixabay_id": 137535,
-   "page": "https://pixabay.com/videos/id-137535/",
+   "pixabay_id": 137528,
+   "page": "https://pixabay.com/videos/id-137528/",
    "user": "Natures_Embrace",
-   "tags": "Essaouira, Morocco, medina, alley, old-town, architecture, Moroccan-architecture, white-wall, blue-door, blue-shutter, sunlight, sunny, narrow-street, historic, travel, tourism, pedestrian-street, handcart, bicycle, camera-movement",
+   "tags": "spice, spice market, Morocco, Marrakech, souk, market stall, spice pyramid, turmeric, seasoning, dried spice, traditional market, bazaar, colorful, yellow, basket, container, food, retail, travel, close-up",
    "kind": "video"
   },
   {
@@ -23,10 +23,10 @@
   {
    "scene": 3,
    "query": "marrakech night",
-   "pixabay_id": 137528,
-   "page": "https://pixabay.com/videos/id-137528/",
-   "user": "Natures_Embrace",
-   "tags": "spice, spice market, Morocco, Marrakech, souk, market stall, spice pyramid, turmeric, seasoning, dried spice, traditional market, bazaar, colorful, yellow, basket, container, food, retail, travel, close-up",
+   "pixabay_id": 128300,
+   "page": "https://pixabay.com/videos/id-128300/",
+   "user": "YakupIpek",
+   "tags": "Morocco, Marrakech, Jemaa el-Fnaa, square, marketplace, market stall, crowd, sunset, dusk, evening, time-lapse, elevated-view, canopy, cityscape, travel, tourism, historic, urban, North Africa, sky, palm tree, open-air market, rooftop-view",
    "kind": "video"
   },
   {
@@ -40,7 +40,7 @@
   },
   {
    "scene": 5,
-   "query": "marrakech palm trees",
+   "query": "date palm trees oasis",
    "pixabay_id": 16139,
    "page": "https://pixabay.com/videos/id-16139/",
    "user": "AcornStudioSpain",
@@ -49,20 +49,20 @@
   },
   {
    "scene": 6,
-   "query": "koutoubia mosque",
-   "pixabay_id": 128300,
-   "page": "https://pixabay.com/videos/id-128300/",
-   "user": "YakupIpek",
-   "tags": "morocco, marrakech, jemaa el-fnaa, 4k, marrakech jemaa el fnaa, square time lapse, market place, sunset",
-   "kind": "video"
-  },
-  {
-   "scene": 7,
-   "query": "atlas mountains morocco",
+   "query": "morocco minaret mosque",
    "pixabay_id": 31926,
    "page": "https://pixabay.com/videos/id-31926/",
    "user": "2427999",
    "tags": "Morocco, coast, rock, wave, surf, sea, ocean, shoreline, seascape, seafoam, cliff, water, landscape, nature, sunset, golden-hour, crashing-wave, coastal-rock, tranquil, travel",
+   "kind": "video"
+  },
+  {
+   "scene": 7,
+   "query": "morocco riad courtyard",
+   "pixabay_id": 31925,
+   "page": "https://pixabay.com/videos/id-31925/",
+   "user": "2427999",
+   "tags": "rocky coast, ocean, wave, sea, rock, coastline, surf, sea foam, tide, seascape, shore, water, spray, rugged, golden hour, Morocco, nature, coastal landscape, crashing wave, sunlight",
    "kind": "video"
   }
  ],
