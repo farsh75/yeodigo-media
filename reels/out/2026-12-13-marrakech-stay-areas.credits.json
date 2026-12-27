@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-13-marrakech-stay-areas",
+ "duration": 18.2,
+ "credits": [
+  {
+   "scene": 1,
+   "query": "marrakech medina street",
+   "pixabay_id": 137535,
+   "page": "https://pixabay.com/videos/id-137535/",
+   "user": "Natures_Embrace",
+   "tags": "Essaouira, Morocco, medina, alley, old-town, architecture, Moroccan-architecture, white-wall, blue-door, blue-shutter, sunlight, sunny, narrow-street, historic, travel, tourism, pedestrian-street, handcart, bicycle, camera-movement",
+   "kind": "video"
+  },
+  {
+   "scene": 2,
+   "query": "jemaa el fna",
+   "pixabay_id": 128301,
+   "page": "https://pixabay.com/videos/id-128301/",
+   "user": "YakupIpek",
+   "tags": "jemaa el-fnaa, jemaa el-fnaa timelapse, jemaa el fnaa 4k, morocco, marrakech, 4k",
+   "kind": "video"
+  },
+  {
+   "scene": 3,
+   "query": "marrakech night",
+   "pixabay_id": 137528,
+   "page": "https://pixabay.com/videos/id-137528/",
+   "user": "Natures_Embrace",
+   "tags": "spice, spice market, Morocco, Marrakech, souk, market stall, spice pyramid, turmeric, seasoning, dried spice, traditional market, bazaar, colorful, yellow, basket, container, food, retail, travel, close-up",
+   "kind": "video"
+  },
+  {
+   "scene": 4,
+   "query": "marrakech city",
+   "pixabay_id": 245025,
+   "page": "https://pixabay.com/videos/id-245025/",
+   "user": "benhulto",
+   "tags": "Marrakech, Morocco, medina, souk, market, butcher, butcher shop, meat, raw meat, cutting, knife, counter, food, traditional, tourism, travel, Africa, Arabic sign, lemon, lime, storefront, shopkeeper",
+   "kind": "video"
+  },
+  {
+   "scene": 5,
+   "query": "marrakech palm trees",
+   "pixabay_id": 16139,
+   "page": "https://pixabay.com/videos/id-16139/",
+   "user": "AcornStudioSpain",
+   "tags": "dunes, desert, Gobi, Sahara, travel, adventure, Africa, Asia, China, sand, landscape, nature, sky, solitude, Morocco, serenity, peace, sunrise, silence, sandboarding",
+   "kind": "video"
+  },
+  {
+   "scene": 6,
+   "query": "koutoubia mosque",
+   "pixabay_id": 128300,
+   "page": "https://pixabay.com/videos/id-128300/",
+   "user": "YakupIpek",
+   "tags": "morocco, marrakech, jemaa el-fnaa, 4k, marrakech jemaa el fnaa, square time lapse, market place, sunset",
+   "kind": "video"
+  },
+  {
+   "scene": 7,
+   "query": "atlas mountains morocco",
+   "pixabay_id": 31926,
+   "page": "https://pixabay.com/videos/id-31926/",
+   "user": "2427999",
+   "tags": "Morocco, coast, rock, wave, surf, sea, ocean, shoreline, seascape, seafoam, cliff, water, landscape, nature, sunset, golden-hour, crashing-wave, coastal-rock, tranquil, travel",
+   "kind": "video"
+  }
+ ],
+ "license": "Pixabay Content License (상업 이용·출처 표기 불필요)"
+}
