@@ -1,14 +1,14 @@
 {
+ "id": "2026-12-28-c-blog-1",
  "queries": [
-  "Naha Okinawa city",
-  "Okinawa Naha evening",
-  "Okinawa street"
+  "Naha Okinawa",
+  "Okinawa street",
+  "Shuri Castle"
  ],
  "place": [
   "naha",
   "okinawa"
  ],
  "exclude": [],
- "for": "blog_cover",
- "id": "2026-12-28-c-blog-1"
+ "for": "blog_cover"
 }

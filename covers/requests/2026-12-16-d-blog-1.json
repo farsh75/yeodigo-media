@@ -2,11 +2,12 @@
  "id": "2026-12-16-d-blog-1",
  "queries": [
   "Kyoto temple winter",
-  "Kyoto temple garden",
-  "Kyoto snow temple"
+  "Kyoto snow",
+  "Kyoto temple"
  ],
  "place": [
-  "kyoto"
+  "kyoto",
+  "japan"
  ],
  "exclude": [],
  "for": "blog_cover"

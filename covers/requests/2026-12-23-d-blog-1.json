@@ -1,15 +1,14 @@
 {
  "id": "2026-12-23-d-blog-1",
  "queries": [
-  "Harbin ice festival night",
+  "Harbin ice festival",
   "Harbin ice sculpture",
-  "China ice snow festival"
+  "Harbin China"
  ],
  "place": [
   "harbin",
   "china"
  ],
  "exclude": [],
- "for": "blog_cover",
- "pixabay_id": 2323272
+ "for": "blog_cover"
 }
