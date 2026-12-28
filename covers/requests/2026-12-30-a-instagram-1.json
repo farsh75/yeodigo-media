@@ -1,13 +1,15 @@
 {
  "id": "2026-12-30-a-instagram-1",
  "queries": [
-  "ryokan yukata tatami",
-  "Japanese ryokan room",
-  "Japan onsen ryokan"
+  "Sapporo snow festival",
+  "snow sculpture Sapporo",
+  "Sapporo snow",
+  "Hokkaido winter night"
  ],
  "place": [
   "japan",
   "ryokan"
  ],
- "exclude": []
+ "exclude": [],
+ "candidates": true
 }
