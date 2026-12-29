@@ -1,0 +1,7 @@
+{
+ "id": "2026-12-12-a-instagram-1-reel-ig",
+ "channel": "instagram",
+ "at": "2026-12-29T11:13:20.196705+00:00",
+ "status": "failed",
+ "error": "HTTP 400 영상 올리기: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+}
