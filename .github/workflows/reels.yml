@@ -27,7 +27,7 @@ jobs:
       - name: 준비
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q pillow
+          pip install -q pillow onnxruntime opencv-python-headless numpy
       - name: 릴스 만들기 (Pixabay 무료 실사 영상)
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
