@@ -1,17 +1,1 @@
-{
- "id": "2026-12-11-c-blog-1",
- "queries": [
-  "Pantheon Rome",
-  "Trastevere Rome",
-  "Rome street"
- ],
- "place": [
-  "rome",
-  "roma",
-  "pantheon",
-  "trastevere"
- ],
- "exclude": [],
- "for": "blog_cover",
- "pixabay_id": 3401918
-}
+{"id": "2026-12-11-c-blog-1", "queries": ["Rome Pantheon", "Rome Italy street", "Rome Trastevere"], "place": ["rome", "italy"], "exclude": [], "for": "blog_cover"}

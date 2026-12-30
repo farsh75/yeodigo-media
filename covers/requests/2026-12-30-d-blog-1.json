@@ -1,16 +1,1 @@
-{
- "id": "2026-12-30-d-blog-1",
- "queries": [
-  "Sapporo snow festival",
-  "snow sculpture Sapporo",
-  "Sapporo snow",
-  "Hokkaido winter night"
- ],
- "place": [
-  "sapporo",
-  "hokkaido"
- ],
- "exclude": [],
- "for": "blog_cover",
- "pixabay_id": 837401
-}
+{"id": "2026-12-30-d-blog-1", "queries": ["Sapporo snow festival", "Sapporo Odori park winter", "Sapporo snow sculpture"], "place": ["sapporo", "hokkaido"], "exclude": [], "for": "blog_cover"}

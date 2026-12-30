@@ -1,15 +1,1 @@
-{
- "id": "2026-12-09-c-blog-1",
- "queries": [
-  "Lake Ashi torii",
-  "Lake Ashi Hakone",
-  "Hakone onsen"
- ],
- "place": [
-  "hakone",
-  "ashi"
- ],
- "exclude": [],
- "for": "blog_cover",
- "pixabay_id": 3971861
-}
+{"id": "2026-12-09-c-blog-1", "queries": ["Hakone Japan", "Hakone Lake Ashi", "Hakone onsen"], "place": ["hakone", "japan"], "exclude": [], "for": "blog_cover"}
