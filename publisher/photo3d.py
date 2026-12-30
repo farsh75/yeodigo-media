@@ -9,6 +9,10 @@ import numpy as np, cv2
 MODEL_URL = "https://github.com/fabio-sim/Depth-Anything-ONNX/releases/download/v2.0.0/depth_anything_v2_vits.onnx"
 MODEL = os.environ.get("DEPTH_MODEL", os.path.expanduser("~/.cache/yeodigo/dav2_vits.onnx"))
 W, H, FPS = 1080, 1920, 30
+def set_size(w, h):
+    global W, H
+    W, H = w, h
+    if hasattr(grade, "v"): del grade.v
 
 def load_model():
     import onnxruntime as ort
@@ -30,25 +34,31 @@ def depth(sess, img):
     d = cv2.dilate(d, np.ones((7, 7), np.uint8))                # 앞 물체 가장자리 번짐(후광) 줄이기
     return cv2.GaussianBlur(d, (0, 0), 2)
 
-def crop916(img, d, margin=1.12):
+def crop916(img, d, margin=1.18):
     """9:16로 자르고 움직임 여유분(margin)만큼 크게."""
     h, w = img.shape[:2]
-    tw, th = (w, int(w * 16 / 9)) if w * 16 / 9 <= h else (int(h * 9 / 16), h)
+    ar = H / W
+    tw, th = (w, int(w * ar)) if w * ar <= h else (int(h / ar), h)
     x0, y0 = (w - tw) // 2, (h - th) // 2
     img, d = img[y0:y0+th, x0:x0+tw], d[y0:y0+th, x0:x0+tw]
     sw, sh = int(W * margin), int(H * margin)
     return cv2.resize(img, (sw, sh), interpolation=cv2.INTER_LANCZOS4), cv2.resize(d, (sw, sh))
 
 MOVES = {  # zoom(전체 확대), par(깊이 비례 확대=입체감), tx/ty(깊이 비례 이동), rot(도)
-    "push":    dict(zoom=0.10, par=0.10, tx=0,    ty=0,    rot=0),
-    "orbit_l": dict(zoom=0.05, par=0.04, tx=-60,  ty=0,    rot=-0.8),
-    "orbit_r": dict(zoom=0.05, par=0.04, tx=60,   ty=0,    rot=0.8),
-    "rise":    dict(zoom=0.04, par=0.04, tx=0,    ty=-70,  rot=0),
-    "reveal":  dict(zoom=-0.10, par=-0.08, tx=0,  ty=0,    rot=0),
+    "push":    dict(zoom=0.16, par=0.24, tx=0,    ty=0,    rot=0),
+    "walk":    dict(zoom=0.22, par=0.32, tx=0,    ty=-20,  rot=0),
+    "walk_l":  dict(zoom=0.20, par=0.28, tx=-70,  ty=-15,  rot=-0.6),
+    "walk_r":  dict(zoom=0.20, par=0.28, tx=70,   ty=-15,  rot=0.6),
+    "orbit_l": dict(zoom=0.08, par=0.12, tx=-150, ty=0,    rot=-1.6),
+    "orbit_r": dict(zoom=0.08, par=0.12, tx=150,  ty=0,    rot=1.6),
+    "rise":    dict(zoom=0.07, par=0.10, tx=0,    ty=-170, rot=0),
+    "reveal":  dict(zoom=-0.16, par=-0.18, tx=0,  ty=0,    rot=0),
+    "push_l":  dict(zoom=0.14, par=0.20, tx=-90,  ty=0,    rot=-0.8),
+    "push_r":  dict(zoom=0.14, par=0.20, tx=90,   ty=0,    rot=0.8),
 }
 
-def ease(t):  # 부드럽게 출발·도착
-    return t * t * (3 - 2 * t)
+def ease(t):  # 걷는 것처럼 거의 일정한 속도(시작만 살짝 부드럽게)
+    return t if t > 0.08 else t * t / 0.16 + 0.04 * (t / 0.08)
 
 def frames(img, d, move, n):
     m = MOVES[move]
@@ -57,7 +67,7 @@ def frames(img, d, move, n):
     oy, ox = (sh - H) / 2, (sw - W) / 2
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
     xo, yo = xx + ox - cx, yy + oy - cy
-    start = 0.10 if m["zoom"] < 0 else 0.0   # reveal은 확대 상태에서 시작
+    start = 0.20 if m["zoom"] < 0 else 0.0   # reveal은 확대 상태에서 시작
     for i in range(n):
         t = ease(i / max(1, n - 1))
         a = np.deg2rad(m["rot"] * t); ca, sa = np.cos(a), np.sin(a)
@@ -74,6 +84,7 @@ def grade(f):
     """가벼운 색보정 + 비네팅(모든 장면 통일감)."""
     f = f.astype(np.float32) / 255
     f = np.clip((f - 0.5) * 1.06 + 0.5 + 0.01, 0, 1)
+    f = np.clip(f * np.array([0.96, 1.0, 1.05], np.float32), 0, 1)   # 따뜻한 톤(BGR: 파랑↓ 빨강↑)
     hsv = cv2.cvtColor(f, cv2.COLOR_BGR2HSV); hsv[..., 1] = np.clip(hsv[..., 1] * 1.08, 0, 1); f = cv2.cvtColor(hsv, cv2.COLOR_HSV2BGR)
     if not hasattr(grade, "v"):
         yy, xx = np.mgrid[0:H, 0:W]; r = np.sqrt(((xx - W/2) / (W/2))**2 + ((yy - H/2) / (H/2))**2)
