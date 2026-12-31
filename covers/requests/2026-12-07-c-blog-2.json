@@ -10,5 +10,6 @@
   "tumon"
  ],
  "exclude": [],
- "for": "blog_cover"
+ "for": "blog_cover",
+ "candidates": true
 }
