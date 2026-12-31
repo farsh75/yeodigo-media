@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-05-c-blog-1",
+ "queries": [
+  "Shinjuku night street",
+  "Tokyo station",
+  "Tokyo night"
+ ],
+ "place": [
+  "tokyo",
+  "shinjuku",
+  "japan"
+ ],
+ "exclude": [],
+ "for": "blog_cover"
+}

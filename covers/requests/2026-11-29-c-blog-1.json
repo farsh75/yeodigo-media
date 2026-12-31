@@ -1,0 +1,11 @@
+{
+ "id": "2026-11-29-c-blog-1",
+ "queries": [
+  "hotel corridor",
+  "hotel room doors",
+  "family hotel room"
+ ],
+ "place": [],
+ "exclude": [],
+ "for": "blog_cover"
+}

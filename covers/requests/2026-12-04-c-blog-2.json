@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-04-c-blog-2",
+ "queries": [
+  "Kanazawa snow crab",
+  "winter seafood market Japan",
+  "oyster grill Japan"
+ ],
+ "place": [
+  "kanazawa",
+  "japan",
+  "itoshima"
+ ],
+ "exclude": [],
+ "for": "blog_cover"
+}

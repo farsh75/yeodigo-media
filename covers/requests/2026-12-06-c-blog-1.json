@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-06-c-blog-1",
+ "queries": [
+  "Jeju coastal road basalt",
+  "Jeju island coast",
+  "Jeju winter"
+ ],
+ "place": [
+  "jeju",
+  "korea"
+ ],
+ "exclude": [],
+ "for": "blog_cover"
+}

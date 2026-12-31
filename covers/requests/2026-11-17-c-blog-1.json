@@ -1,0 +1,15 @@
+{
+ "id": "2026-11-17-c-blog-1",
+ "queries": [
+  "glass igloo northern lights",
+  "Maldives overwater villa",
+  "aurora igloo"
+ ],
+ "place": [
+  "maldives",
+  "finland",
+  "lapland"
+ ],
+ "exclude": [],
+ "for": "blog_cover"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-07-c-blog-2",
+ "queries": [
+  "Tumon Bay Guam",
+  "Guam beach",
+  "Gun Beach Guam"
+ ],
+ "place": [
+  "guam",
+  "tumon"
+ ],
+ "exclude": [],
+ "for": "blog_cover"
+}

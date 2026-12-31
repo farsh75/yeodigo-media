@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-13-c-blog-1",
+ "queries": [
+  "Marrakech medina alley",
+  "Marrakech riad",
+  "Jemaa el Fna"
+ ],
+ "place": [
+  "marrakech",
+  "morocco"
+ ],
+ "exclude": [],
+ "for": "blog_cover"
+}

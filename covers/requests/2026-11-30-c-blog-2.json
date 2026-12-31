@@ -1,0 +1,16 @@
+{
+ "id": "2026-11-30-c-blog-2",
+ "queries": [
+  "ryokan tatami room",
+  "Japanese ryokan",
+  "onsen ryokan"
+ ],
+ "place": [
+  "ryokan",
+  "japan",
+  "shima",
+  "gunma"
+ ],
+ "exclude": [],
+ "for": "blog_cover"
+}

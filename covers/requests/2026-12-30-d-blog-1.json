@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-30-d-blog-1",
+ "queries": [
+  "Sapporo snow festival",
+  "Sapporo Odori Park winter",
+  "Otaru canal winter"
+ ],
+ "place": [
+  "sapporo",
+  "hokkaido",
+  "otaru",
+  "japan"
+ ],
+ "exclude": [],
+ "for": "blog_cover"
+}
